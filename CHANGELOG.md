@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.25.0
+
+- Die Geschichte ist da: ein gemaltes Intro, eine Szene nach jedem der drei Bosse, ein Brief und ein Ende, wenn alle neun Lampen brennen. Mit E, Leertaste oder Klick geht es weiter, Esc überspringt
+- Die Bewohner haben neue Dinge zu erzählen, je mehr Lampen brennen. Eine kleine Sprechblase zeigt, wer etwas Neues weiß
+- Neu im Bahnhof: die Bilderlaterne. Sie zeigt dir jede Szene, die du schon erlebt hast
+- Nach dem Ende sieht der Bahnhof anders aus. Mehr wird nicht verraten
+
 ## 0.24.2
 
 - Asche-Krabbler, Rußhaufen und die Wachs-Bildnerin neu und viel feiner gezeichnet: Kohleplatten über Glut, Risse in der Maske, Kerzenstummel am Rock und Wachs an der Schere

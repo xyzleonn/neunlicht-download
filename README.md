@@ -39,6 +39,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 
 <table>
 <tr>
+<td width="50%"><img src="docs/bilder/intro1.webp" alt="Gemaltes Bild: eine Stadt unter der Erde mit neun brennenden Lampen"><br><b>Eine Stadt, die nie dunkel wurde</b><br>Bis einer in einer Nacht alle Lampen löschte. Gemalte Szenen erzählen, warum.</td>
+<td width="50%"><img src="docs/bilder/intro5.webp" alt="Gemaltes Bild: die weiße Katze mit brennendem Schwanz im dunklen Bahnhof"><br><b>Nur eine Flamme hatte er vergessen</b><br>Je mehr Lampen brennen, desto mehr erzählen dir die Bewohner.</td>
+</tr>
+<tr>
 <td width="50%"><img src="docs/bilder/bahnhof.webp" alt="Der Bahnhof mit Bäckerei, Uhrenladen und Katze"><br><b>Der alte Bahnhof</b><br>Dein Zuhause zwischen den Runs. Jeder gerettete Bewohner macht ihn heller.</td>
 <td width="50%"><img src="docs/bilder/karten.webp" alt="Kartenauswahl mit drei Karten"><br><b>Karten</b><br>Zwölf Karten mit je drei Stufen. Manche verstärken sich gegenseitig.</td>
 </tr>
