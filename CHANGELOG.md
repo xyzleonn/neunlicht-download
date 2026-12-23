@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.24.1
+
+- Schmelzer und Lore neu und viel feiner gezeichnet: Helm mit Nieten, Lederschürze und glühendem Kessel, verrostete Wanne mit Grubenlampen als Augen
+- Alle Räume der Ruß-Gießerei haben mehr Details an Wand und Boden, am meisten die Gießhalle
+
 ## 0.24.0
 
 - Welt zwei: die Ruß-Gießerei. Nach dem ersten Boss gehst du heim oder steigst mit deinen Karten weiter hinab. Dein Sieg zählt in beiden Fällen
