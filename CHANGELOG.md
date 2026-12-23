@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.30.0
+
+- Welt vier: das Glaswerk. Nach dem Fährmann gehst du nach Hause oder noch tiefer hinab, mit all deinen Karten
+- Überall stehen Spiegel. Ein Funke, der von einem Spiegel kommt, trifft doppelt so hart. Auch die Schüsse der Gegner prallen ab
+- Drei neue Gegner: Der Spiegelträger wirft Funken von vorn zurück, der Scherbling zerfällt in zwei kleine, der Lehrling bläst Glaskugeln, die beim Platzen jeden treffen, der daneben steht
+- Neuer Boss: der Glasbläser. Er stellt drei Spiegelbilder von sich auf, und nur der Echte wirft einen Schatten
+- Sechs neue Räume und das Ereignis Scherbenregen
+- Ein neues gemaltes Bild, ein neuer Bewohner im Bahnhof und zwei neue Musikstücke
+- Das Gegnerbuch hat jetzt 27 Seiten, die Bestwerte zeigen auch Siege in Welt vier, und der Endlosmodus wechselt durch alle vier Welten
+
 ## 0.29.0
 
 - Nachglühen: Ein Funke, der eine Weile liegt oder von der Wand abprallt, glüht kurz hell nach. Rufst du ihn genau dann zurück, trifft er Hüte und Rüstung doppelt und bricht Rußpanzer
