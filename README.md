@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
 
-<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · zwei Welten spielbar · Deutsch</p>
+<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · drei Welten spielbar · Deutsch</p>
 
 <p align="center">
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
@@ -28,7 +28,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 
 - **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
 - **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
-- **Zwei Welten:** Nach dem ersten Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten hinab in die Ruß-Gießerei.
+- **Drei Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel.
 - **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
 - **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
@@ -53,7 +53,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
-<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Drei Bosse</b><br>Oben warten der Oberlöscher oder die Gärtnerin, unten die Wachs-Bildnerin.</td>
+<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Vier Bosse</b><br>Oben warten der Oberlöscher oder die Gärtnerin, darunter die Wachs-Bildnerin und ganz unten der Fährmann.</td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/nachahmer.webp" alt="Der riesige Schatten der Katze läuft ihr hinterher"><br><b>Der Nachahmer</b><br>Dein eigener Schatten macht dir alles nach. Lock ihn auf die Stachelplatten.</td>
@@ -64,7 +64,11 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <td width="50%"><img src="docs/bilder/bildnerin.webp" alt="Die Wachs-Bildnerin öffnet ihre riesige Schere über der Katze"><br><b>Die Wachs-Bildnerin</b><br>Sie gießt dich in Wachs ab. Aber Wachs brennt.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Achtzehn Seiten. Manche füllen sich erst sehr spät.</td>
+<td width="50%"><img src="docs/bilder/flutviertel.webp" alt="Kampf in der Kanalgasse gegen Taucher, Einsiedler und Schirmqualle"><br><b>Das Flutviertel</b><br>Die Strömung trägt deine Funken fort. Ruf sie, bevor sie verschwinden.</td>
+<td width="50%"><img src="docs/bilder/faehrmann.webp" alt="Der Fährmann mit umgedrehtem Boot auf dem Rücken schickt Flutwellen über den Anleger"><br><b>Der Fährmann</b><br>Er bringt jeden hinüber. Nur keinen zurück.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Zweiundzwanzig Seiten. Manche füllen sich erst sehr spät.</td>
 <td width="50%"><img src="docs/bilder/verloren.webp" alt="Ein riesiger Löschhut senkt sich über die Katze, ihre Karten verwehen"><br><b>Wenn ein Lauf endet</b><br>Der große Hut kommt. Und deine Karten verwehen.</td>
 </tr>
 </table>
@@ -88,6 +92,12 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 | Asche-Krabbler | gräbt sich heran. Ein liegender Funke treibt ihn heraus |
 | Schmelzer | ist vorn aus Eisen. Triff ihn von hinten, mit dem Rückruf oder wenn er schöpft |
 | Lore | rast geradeaus. Locke sie gegen eine Wand, dann nimmt sie doppelten Schaden |
+
+| Im Flutviertel | Was sie tun |
+| --- | --- |
+| Taucher | zieht dich mit der Harpune heran. Triff das Seil, dann taumelt er |
+| Einsiedler | verkriecht sich in seiner Laterne. Der Rückruf zerrt ihn heraus |
+| Schirmqualle | zieht sich zusammen und stößt zu |
 
 Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am Boden und verliert seinen Stab. Und das Wachs der Wachslinge brennt, wenn du hineinschießt.
 
@@ -126,7 +136,9 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Erste Welt mit elf Räumen, zwei Bossen, Karten, Laden und Schreinen
 - [x] Eigene Musik und Effekte
 - [x] Browser-Version, Windows- und Linux-App
-- [ ] Geschichte und Dialoge
+- [x] Geschichte und Dialoge
+- [x] Zweite Welt: die Ruß-Gießerei
+- [x] Dritte Welt: das Flutviertel
 - [ ] Weitere Welten
 - [ ] Masterys, Overkill-Modus und Speedrun-Modus
 

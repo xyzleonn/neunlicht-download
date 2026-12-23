@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.27.0
+
+- Welt drei: das Flutviertel. Nach der Wachs-Bildnerin gehst du nach Hause oder noch tiefer hinab, mit all deinen Karten
+- Hier zieht die Strömung. Liegende Funken treiben davon und verschwinden am Rand, und auch die Katze wird mitgezogen
+- Sieben neue Räume und das Ereignis Springflut: Dann strömt das Wasser überall und wechselt die Richtung
+- Drei neue Gegner: Der Taucher zieht dich mit der Harpune heran, der Einsiedler verkriecht sich in seiner Laterne, die Schirmqualle stößt zu
+- Neuer Boss: der Fährmann mit dem Boot auf dem Rücken, dazu eine neue gemalte Szene und eigene Musik für Gebiet und Kampf
+- Der Endlosmodus wechselt jetzt durch alle drei Welten
+- Das Gegnerbuch hat vier neue Seiten, die Bestwerte eine Spalte für Welt drei
+
 ## 0.26.1
 
 - Das Hauptmenü ist aufgeräumt: wenige Punkte mit viel Platz. Modus und Schwierigkeit wählst du jetzt im neuen Fenster „Fahrkarte“
