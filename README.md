@@ -29,7 +29,9 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
 - **Immer anders:** Acht Räume pro Run. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
-- **Drei Schwierigkeiten:** Dämmerung, Nacht und Finsternis. Dazu kommt ein Endlosmodus mit Bestenliste.
+- **Drei Schwierigkeiten und Overkill:** Dämmerung, Nacht, Finsternis. Wer Finsternis schafft, öffnet Overkill mit neun Stufen, und jede bringt eine Regel mehr.
+- **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
+- **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
 <tr>
