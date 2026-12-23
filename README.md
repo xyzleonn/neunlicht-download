@@ -1,0 +1,101 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
+
+<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · erste Welt spielbar · Deutsch</p>
+
+<p align="center">
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.AppImage"><img src="docs/bilder/knopf-linux.svg" width="230" alt="Für Linux herunterladen"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip"><img src="docs/bilder/knopf-browser.svg" width="230" alt="Für Browser herunterladen"></a>
+</p>
+
+<p align="center"><sub>Am Mac nimmst du die Browser-Version: entpacken und <code>index.html</code> öffnen. · <a href="https://github.com/xyzleonn/neunlicht-download/releases">Alle Versionen</a></sub></p>
+
+<p align="center"><a href="#so-spielt-es-sich">Spiel</a> · <a href="#steuerung">Steuerung</a> · <a href="#wem-du-begegnest">Figuren</a> · <a href="#loslegen">Loslegen</a></p>
+
+---
+
+<img src="docs/bilder/katze.png" align="right" width="114" alt="Die Heldin: eine weiße Katze mit rotem Schal und brennendem Schwanz">
+
+Die Löscher haben in der ganzen Stadt das Licht ausgemacht. Alle neun Lampen sind dunkel, die Bewohner sind verschwunden. Nur eine kleine weiße Katze brennt noch, und zwar am Schwanz.
+
+Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück und holst Raum für Raum das Licht nach Hause.
+
+<br clear="right">
+
+## So spielt es sich
+
+<p align="center"><img src="docs/bilder/kampf.webp" width="100%" alt="Kurzer Kampf in der Pilzgrotte: Die Katze schießt Funken und ruft sie zurück"></p>
+
+- **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
+- **Immer anders:** Acht Räume pro Run. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
+- **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
+- **Drei Schwierigkeiten:** Dämmerung, Nacht und Finsternis. Dazu kommt ein Endlosmodus mit Bestenliste.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/bilder/bahnhof.webp" alt="Der Bahnhof mit Bäckerei, Uhrenladen und Katze"><br><b>Der alte Bahnhof</b><br>Dein Zuhause zwischen den Runs. Jeder gerettete Bewohner macht ihn heller.</td>
+<td width="50%"><img src="docs/bilder/karten.webp" alt="Kartenauswahl mit drei Karten"><br><b>Karten</b><br>Zwölf Karten mit je drei Stufen. Manche verstärken sich gegenseitig.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/laden.webp" alt="Muldos Laden mit fünf Waren"><br><b>Muldos Sack</b><br>Der Maulwurf Muldo verkauft Fundstücke gegen Münzen.</td>
+<td width="50%"><img src="docs/bilder/schrein.webp" alt="Schreinraum mit drei Truhen"><br><b>Schreine</b><br>Drei Truhen, aber nur eine lässt sich öffnen.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
+<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Zwei Bosse</b><br>Am Ende warten der Oberlöscher oder die Gärtnerin.</td>
+</tr>
+</table>
+
+## Wem du begegnest
+
+<p align="center"><img src="docs/bilder/gegner.png" alt="Fünf Gegner: kleiner Löscher, Funkenmotte, Wachsling, Puster und großer Löscher"></p>
+
+| Gegner | Was sie tun |
+| --- | --- |
+| Löscher | jagen dich, im Kleinen wie im Großen |
+| Funkenmotte | frisst Funken, die du liegen lässt |
+| Wachsling | hinterlässt Pfützen und teilt sich |
+| Puster | bläst dich und deine Funken weg |
+
+<p align="center"><img src="docs/bilder/gefaehrten.png" alt="Drei Gefährten: Rußling, Wachs-Maus und Funken-Greif"></p>
+
+**Gefährten** sitzen in Käfigen. Schießt du einen auf, begleitet er dich bis zum Ende des Runs: Rußling, Wachs-Maus oder Funken-Greif.
+
+## Steuerung
+
+| Aktion | Tasten |
+| --- | --- |
+| Laufen | W A S D |
+| Schießen | Pfeiltasten oder Maus |
+| Springen | Leertaste oder linke Umschalttaste |
+| Funken zurückrufen | E, Q, Enter oder rechte Umschalttaste |
+| Ansprechen, kaufen | E oder Enter |
+| Pause | P oder Esc |
+| Ton aus | M |
+
+Ein Controller funktioniert auch.
+
+## Loslegen
+
+| System | So geht es |
+| --- | --- |
+| Windows | `Neunlicht.exe` laden und doppelklicken, nichts zu installieren. Zeigt Windows eine Warnung, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Das Spiel ist noch nicht signiert. |
+| Linux | `Neunlicht-linux.AppImage` laden, mit `chmod +x Neunlicht-linux.AppImage` ausführbar machen und starten. |
+| Mac und alle anderen | `neunlicht-browser.zip` laden, entpacken und `index.html` im Browser öffnen. |
+
+Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ kannst du sie als Text kopieren und auf ein anderes Gerät mitnehmen.
+
+## Wie es weitergeht
+
+- [x] Erste Welt mit elf Räumen, zwei Bossen, Karten, Laden und Schreinen
+- [x] Eigene Musik und Effekte
+- [x] Browser-Version, Windows- und Linux-App
+- [ ] Geschichte und Dialoge
+- [ ] Weitere Welten
+- [ ] Masterys, Overkill-Modus und Speedrun-Modus
+
+## Rechte
+
+Du darfst Neunlicht kostenlos herunterladen und spielen. Alle Rechte am Spiel bleiben vorbehalten, bitte lade es nicht woanders hoch und verkaufe es nicht. Neunlicht ist ein Arbeitstitel.
+
+Das Gemurmel der Bewohner stammt von [elevenlabs.io](https://elevenlabs.io). Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Electron](https://www.electronjs.org).
