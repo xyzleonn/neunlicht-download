@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.26.1
+
+- Das Hauptmenü ist aufgeräumt: wenige Punkte mit viel Platz. Modus und Schwierigkeit wählst du jetzt im neuen Fenster „Fahrkarte“
+- Masterys, Bestwerte und Gegnerbuch liegen zusammen unter „Sammlung“
+
 ## 0.26.0
 
 - Alle Menüs sind neu gezeichnet: Fenster an Ketten mit Messingecken, Holzwegweiser in der Pause, Kerzen und Laternen als Regler, Erinnerungen als Bilder an der Leine
