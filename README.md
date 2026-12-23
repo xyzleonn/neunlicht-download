@@ -35,6 +35,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Drei Schwierigkeiten und Overkill:** Dämmerung, Nacht, Finsternis. Wer Finsternis schafft, öffnet Overkill mit neun Stufen, und jede bringt eine Regel mehr.
 - **Neun Leben:** Zündest du im Bahnhof den Katzenschrein an, startest du mit neun Flammen, aber ohne jede Heilung. Mit jedem verlorenen Leben schrumpft die Katze.
 - **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
+- **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
@@ -47,7 +48,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <td width="50%"><img src="docs/bilder/karten.webp" alt="Kartenauswahl mit drei Karten"><br><b>Karten</b><br>Zwölf Karten mit je drei Stufen. Manche verstärken sich gegenseitig.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/laden.webp" alt="Muldos Laden mit fünf Waren"><br><b>Muldos Sack</b><br>Der Maulwurf Muldo verkauft Fundstücke gegen Münzen.</td>
+<td width="50%"><img src="docs/bilder/laden.webp" alt="Muldos Laden mit sechs Waren"><br><b>Muldos Sack</b><br>Der Maulwurf Muldo verkauft Fundstücke. Für alle reichen die Münzen nie.</td>
 <td width="50%"><img src="docs/bilder/schrein.webp" alt="Schreinraum mit drei Truhen"><br><b>Schreine</b><br>Drei Truhen, aber nur eine lässt sich öffnen.</td>
 </tr>
 <tr>
@@ -61,6 +62,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <tr>
 <td width="50%"><img src="docs/bilder/giesserei.webp" alt="Kampf in der Gießhalle gegen Schmelzer, Asche-Krabbler und Lore"><br><b>Die Ruß-Gießerei</b><br>Rußhaufen ersticken deine Funken. Drei auf einmal, und sie fliegen in die Luft.</td>
 <td width="50%"><img src="docs/bilder/bildnerin.webp" alt="Die Wachs-Bildnerin öffnet ihre riesige Schere über der Katze"><br><b>Die Wachs-Bildnerin</b><br>Sie gießt dich in Wachs ab. Aber Wachs brennt.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Achtzehn Seiten. Manche füllen sich erst sehr spät.</td>
+<td width="50%"><img src="docs/bilder/verloren.webp" alt="Ein riesiger Löschhut senkt sich über die Katze, ihre Karten verwehen"><br><b>Wenn ein Lauf endet</b><br>Der große Hut kommt. Und deine Karten verwehen.</td>
 </tr>
 </table>
 

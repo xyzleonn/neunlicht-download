@@ -1,5 +1,16 @@
 # Änderungen
 
+## 0.26.0
+
+- Alle Menüs sind neu gezeichnet: Fenster an Ketten mit Messingecken, Holzwegweiser in der Pause, Kerzen und Laternen als Regler, Erinnerungen als Bilder an der Leine
+- Neu: das Gegnerbuch auf dem Startbild und in der Pause. Besiegte Gegner stehen mit Bild und Tipp drin. Was du noch nicht kennst, ist grau und heißt ???. Das gilt jetzt überall, auch für Kombos, Schals, Erinnerungen und Belohnungen
+- Acht neue Gegenstände bei Muldo: Hufeisen, Ersatzbrille, Wecker, Taschenspiegel, Sparschwein, Dietrich, Teekanne und Roter Faden. Er hat jetzt sechs Waren dabei
+- Alles im Laden ist teurer, und Gegner lassen seltener Münzen fallen. Für alles reicht es vor dem Boss nicht mehr
+- Finsternis und Overkill sind deutlich schwerer: mehr Gegner auf einmal, schneller, seltener Kisten, und sie werden im Lauf immer zäher
+- Neue Szene, wenn du einen Lauf verlierst. Mit E, Leertaste oder Klick überspringst du sie
+- Die Bewohner plaudern: Wer seine Geschichte erzählt hat, sagt beim nächsten Ansprechen etwas anderes, auch zu deinem letzten Lauf. Muldo macht mit
+- Ein paar Dinge sind versteckt
+
 ## 0.25.1
 
 - Im Intro liegt die Katze jetzt gemütlich auf der Schulter des Lampenwärters
