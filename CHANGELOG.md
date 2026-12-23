@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.29.0
+
+- Nachglühen: Ein Funke, der eine Weile liegt oder von der Wand abprallt, glüht kurz hell nach. Rufst du ihn genau dann zurück, trifft er Hüte und Rüstung doppelt und bricht Rußpanzer
+- Fahrplantafel im Bahnhof: Jeder Wochentag hat seine eigene Regel, zum Beispiel Zugausfall oder Nachtschicht. Du schaltest die Tafel ein, wenn du danach fahren willst. Speedruns nach Plan bekommen eigene Bestzeiten
+- Sternensplitter: Im Endlosmodus liegt nach jedem vierten Raum einer. Sie malen nach und nach acht Sternbilder über den Bahnhof, die klingen, wenn die Katze darunter steht
+- Wachsabdrücke: Wer die Bildnerin erlöst hat, kann im Gegnerbuch jede Seite als Abdruck sehen, mit Tipps zu Hut und Rüstung
+- Notrufe: Der Bewohner, dessen Mitbringsel du trägst, hilft dir einmal im Lauf, sobald du höchstens zwei Flammen hast (Taste C). Jede Hilfe hat einen Haken
+- Stille Räume: ein neues Tor ohne Kampf, mit einer Spieluhr oder einer Laterne voller Zettel. Wer sich Zeit nimmt, hört im Bahnhof später davon
+
 ## 0.28.1
 
 - Katzenwäsche neu gezeichnet: Die Katze hebt jetzt eine ihrer vier Pfoten, leckt sie ab und streicht sich damit übers Gesicht. Vorher sah es aus, als wüchse ihr ein fünftes Bein

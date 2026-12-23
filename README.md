@@ -36,6 +36,8 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Neun Leben:** Zündest du im Bahnhof den Katzenschrein an, startest du mit neun Flammen, aber ohne jede Heilung. Mit jedem verlorenen Leben schrumpft die Katze.
 - **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
 - **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???.
+- **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
+- **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
@@ -116,6 +118,7 @@ Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am
 | Bahn der Funken biegen | Rückruf halten, dann Pfeiltasten oder Maus |
 | Putzen (an Wasser oder Laterne), Spielzeug werfen | F |
 | Ansprechen, kaufen | E oder Enter |
+| Notruf, einmal im Lauf ab zwei Flammen | C |
 | Pause | P oder Esc |
 | Ton aus | M |
 
@@ -140,7 +143,7 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Zweite Welt: die Ruß-Gießerei
 - [x] Dritte Welt: das Flutviertel
 - [ ] Weitere Welten
-- [ ] Masterys, Overkill-Modus und Speedrun-Modus
+- [x] Masterys, Overkill-Modus und Speedrun-Modus
 
 ## Rechte
 
