@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.28.1
+
+- Katzenwäsche neu gezeichnet: Die Katze hebt jetzt eine ihrer vier Pfoten, leckt sie ab und streicht sich damit übers Gesicht. Vorher sah es aus, als wüchse ihr ein fünftes Bein
+
 ## 0.28.0
 
 - Rückruf halten: Von jedem liegenden Funken läuft jetzt ein flackernder Lichtfaden zur Katze. Steht etwas im Weg, knickt er drum herum
