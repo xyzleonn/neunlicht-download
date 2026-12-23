@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.25.1
+
+- Im Intro liegt die Katze jetzt gemütlich auf der Schulter des Lampenwärters
+
 ## 0.25.0
 
 - Die Geschichte ist da: ein gemaltes Intro, eine Szene nach jedem der drei Bosse, ein Brief und ein Ende, wenn alle neun Lampen brennen. Mit E, Leertaste oder Klick geht es weiter, Esc überspringt
