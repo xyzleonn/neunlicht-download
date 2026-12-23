@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.24.2
+
+- Asche-Krabbler, Rußhaufen und die Wachs-Bildnerin neu und viel feiner gezeichnet: Kohleplatten über Glut, Risse in der Maske, Kerzenstummel am Rock und Wachs an der Schere
+- Ihre Wachs-Abgüsse haben Laufspuren und hohle, glimmende Augen, damit du die falsche Katze sofort erkennst
+- Die erlöste Bildnerin im Bahnhof trägt jetzt Lederschürze und Werkzeug
+
 ## 0.24.1
 
 - Schmelzer und Lore neu und viel feiner gezeichnet: Helm mit Nieten, Lederschürze und glühendem Kessel, verrostete Wanne mit Grubenlampen als Augen
