@@ -28,8 +28,11 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 
 - **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
 - **Immer anders:** Acht Räume pro Run. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
+- **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
+- **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
 - **Drei Schwierigkeiten und Overkill:** Dämmerung, Nacht, Finsternis. Wer Finsternis schafft, öffnet Overkill mit neun Stufen, und jede bringt eine Regel mehr.
+- **Neun Leben:** Zündest du im Bahnhof den Katzenschrein an, startest du mit neun Flammen, aber ohne jede Heilung. Mit jedem verlorenen Leben schrumpft die Katze.
 - **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
@@ -46,6 +49,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
 <td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Zwei Bosse</b><br>Am Ende warten der Oberlöscher oder die Gärtnerin.</td>
 </tr>
+<tr>
+<td width="50%"><img src="docs/bilder/nachahmer.webp" alt="Der riesige Schatten der Katze läuft ihr hinterher"><br><b>Der Nachahmer</b><br>Dein eigener Schatten macht dir alles nach. Lock ihn auf die Stachelplatten.</td>
+<td width="50%"><img src="docs/bilder/schwur.webp" alt="Fenster mit den drei Schwüren Gier, Wind und Übermut"><br><b>Altar der Schwüre</b><br>Drei Versprechen, eins pro Run.</td>
+</tr>
 </table>
 
 ## Wem du begegnest
@@ -58,6 +65,9 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 | Funkenmotte | frisst Funken, die du liegen lässt |
 | Wachsling | hinterlässt Pfützen und teilt sich |
 | Puster | bläst dich und deine Funken weg |
+| Funkendieb | stopft liegende Funken in seinen Sack und rennt kichernd zu seinem Loch |
+
+Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am Boden und verliert seinen Stab. Und das Wachs der Wachslinge brennt, wenn du hineinschießt.
 
 <p align="center"><img src="docs/bilder/gefaehrten.png" alt="Drei Gefährten: Rußling, Wachs-Maus und Funken-Greif"></p>
 
@@ -71,6 +81,8 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 | Schießen | Pfeiltasten oder Maus |
 | Springen | Leertaste oder linke Umschalttaste |
 | Funken zurückrufen | E, Q, Enter oder rechte Umschalttaste |
+| Bahn der Funken biegen | Rückruf halten, dann Pfeiltasten oder Maus |
+| Putzen (an Wasser oder Laterne), Spielzeug werfen | F |
 | Ansprechen, kaufen | E oder Enter |
 | Pause | P oder Esc |
 | Ton aus | M |

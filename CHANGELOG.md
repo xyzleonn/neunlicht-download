@@ -1,5 +1,18 @@
 # Änderungen
 
+## 0.23.0
+
+- Funkendieb: klaut liegende Funken und flieht kichernd in sein Loch. Ein Rückruf oder Sprung holt alles zurück
+- Hüte fliegen: Der Rückruf schlägt Löschern den Hut ab, und wer darüber stolpert, verliert seinen Stab
+- Rückruf halten: Die Katze schnurrt, die Zeit wird langsamer, und du biegst die Flugbahn deiner Funken
+- Wachspfützen brennen, wenn ein Funke hindurchfliegt
+- Neues Ereignis „Der Nachahmer“: Dein eigener Schatten jagt dich
+- Altar der Schwüre im Schreinraum: Gier, Wind oder Übermut
+- Katzenwäsche an Wasser und Laternen bringt eine halbe Flamme, weckt aber alle Gegner
+- Muldo verliert die Geduld, wenn du zu oft kramst, und verschenkt danach eine Stoffmaus zum Ablenken
+- Schrein der neun Leben im Bahnhof: neun Flammen, keine Heilung
+- Desktop-Apps viel kleiner: Windows 8 statt 108 MB, Linux 8 MB als `.deb` oder etwa 97 MB als AppImage. Spielstände aus der alten App nimmst du mit „Spielstände mitnehmen“ mit
+
 ## 0.22.0
 
 - Endlosmodus viel schwerer: weniger Karten, jede Runde neue Regeln, und Rußpanzer knackt nur ein gezielter Schuss. Die Rangliste beginnt neu, dein alter Bestwert bleibt darunter stehen
