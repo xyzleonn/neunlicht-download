@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.28.0
+
+- Rückruf halten: Von jedem liegenden Funken läuft jetzt ein flackernder Lichtfaden zur Katze. Steht etwas im Weg, knickt er drum herum
+- Schlägt der Rückruf einen Hut vom Kopf, stockt das Spiel ganz kurz, es scheppert nach Metall, und am Rand blitzt es
+- Katzenwäsche: Die Ohren legen sich bei jedem Zug an. Mit der letzten Flamme fehlt das ruhige Leuchten, dafür hörst du leise das Herz
+- Rufst du fast alle Funken auf einmal, wird die Musik dumpf und reißt wieder auf, sobald sie da sind
+- Schwur des Übermuts: Das Schalende zuckt, wenn ein Gegner in die Nähe kommt, der danach greifen könnte
+- Sprung und Rückruf werden kurz vorgemerkt, wenn du einen Moment zu früh drückst
+
 ## 0.27.0
 
 - Welt drei: das Flutviertel. Nach der Wachs-Bildnerin gehst du nach Hause oder noch tiefer hinab, mit all deinen Karten
