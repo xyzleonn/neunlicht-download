@@ -1,5 +1,17 @@
 # Änderungen
 
+## 0.24.0
+
+- Welt zwei: die Ruß-Gießerei. Nach dem ersten Boss gehst du heim oder steigst mit deinen Karten weiter hinab. Dein Sieg zählt in beiden Fällen
+- Sechs neue Räume, die Wachskathedrale und zwei neue Musikstücke
+- Neue Gegner: Asche-Krabbler, Schmelzer und Lore
+- Rußhaufen ersticken Funken, aber drei auf einmal oder ein großer sprengen sie. Dazu das Ereignis „Rußregen“
+- Neuer Boss: die Wachs-Bildnerin mit Riesenschere, Abgüssen und Wachsregen. Wer sie erlöst, trifft sie im Bahnhof wieder
+- Endlosmodus wechselt jede Runde zwischen beiden Welten
+- Bestwerte zeigen, wie oft du Welt zwei geschafft hast
+- Statt schwarzer Balken leuchtet der Raum weich weiter, wenn das Fenster nicht 16:9 ist
+- Behoben: Fällt die Grafik beim Start oder im Spiel kurz aus, fängt sich das Spiel wieder, statt schwarz zu bleiben oder nicht zu starten
+
 ## 0.23.0
 
 - Funkendieb: klaut liegende Funken und flieht kichernd in sein Loch. Ein Rückruf oder Sprung holt alles zurück

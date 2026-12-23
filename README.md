@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
 
-<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · erste Welt spielbar · Deutsch</p>
+<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · zwei Welten spielbar · Deutsch</p>
 
 <p align="center">
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
@@ -27,7 +27,8 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <p align="center"><img src="docs/bilder/kampf.webp" width="100%" alt="Kurzer Kampf in der Pilzgrotte: Die Katze schießt Funken und ruft sie zurück"></p>
 
 - **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
-- **Immer anders:** Acht Räume pro Run. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
+- **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
+- **Zwei Welten:** Nach dem ersten Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten hinab in die Ruß-Gießerei.
 - **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
 - **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
@@ -47,11 +48,15 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
-<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Zwei Bosse</b><br>Am Ende warten der Oberlöscher oder die Gärtnerin.</td>
+<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Drei Bosse</b><br>Oben warten der Oberlöscher oder die Gärtnerin, unten die Wachs-Bildnerin.</td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/nachahmer.webp" alt="Der riesige Schatten der Katze läuft ihr hinterher"><br><b>Der Nachahmer</b><br>Dein eigener Schatten macht dir alles nach. Lock ihn auf die Stachelplatten.</td>
 <td width="50%"><img src="docs/bilder/schwur.webp" alt="Fenster mit den drei Schwüren Gier, Wind und Übermut"><br><b>Altar der Schwüre</b><br>Drei Versprechen, eins pro Run.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/giesserei.webp" alt="Kampf in der Gießhalle gegen Schmelzer, Asche-Krabbler und Lore"><br><b>Die Ruß-Gießerei</b><br>Rußhaufen ersticken deine Funken. Drei auf einmal, und sie fliegen in die Luft.</td>
+<td width="50%"><img src="docs/bilder/bildnerin.webp" alt="Die Wachs-Bildnerin öffnet ihre riesige Schere über der Katze"><br><b>Die Wachs-Bildnerin</b><br>Sie gießt dich in Wachs ab. Aber Wachs brennt.</td>
 </tr>
 </table>
 
@@ -66,6 +71,14 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 | Wachsling | hinterlässt Pfützen und teilt sich |
 | Puster | bläst dich und deine Funken weg |
 | Funkendieb | stopft liegende Funken in seinen Sack und rennt kichernd zu seinem Loch |
+
+<p align="center"><img src="docs/bilder/gegner2.png" alt="Asche-Krabbler, Schmelzer, Lore und die Wachs-Bildnerin"></p>
+
+| In der Gießerei | Was sie tun |
+| --- | --- |
+| Asche-Krabbler | gräbt sich heran. Ein liegender Funke treibt ihn heraus |
+| Schmelzer | ist vorn aus Eisen. Triff ihn von hinten, mit dem Rückruf oder wenn er schöpft |
+| Lore | rast geradeaus. Locke sie gegen eine Wand, dann nimmt sie doppelten Schaden |
 
 Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am Boden und verliert seinen Stab. Und das Wachs der Wachslinge brennt, wenn du hineinschießt.
 
