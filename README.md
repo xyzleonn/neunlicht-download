@@ -30,12 +30,15 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
 - **Drei Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel.
 - **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
+- **Nachglühen:** Ein Funke, der länger liegt oder von der Wand abprallt, glüht kurz auf. Rufst du ihn genau dann zurück, knackt er Hüte und Rüstung doppelt so hart.
 - **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
 - **Drei Schwierigkeiten und Overkill:** Dämmerung, Nacht, Finsternis. Wer Finsternis schafft, öffnet Overkill mit neun Stufen, und jede bringt eine Regel mehr.
 - **Neun Leben:** Zündest du im Bahnhof den Katzenschrein an, startest du mit neun Flammen, aber ohne jede Heilung. Mit jedem verlorenen Leben schrumpft die Katze.
 - **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
-- **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???.
+- **Notrufe:** Einmal im Lauf rufst du den Bewohner, dessen Mitbringsel du trägst, sobald du höchstens zwei Flammen hast. Jede Hilfe hat einen Haken.
+- **Stille Räume:** Hinter manchem Tor wartet kein Kampf, nur eine Spieluhr oder eine Laterne für deinen Zettel.
+- **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???. Später zeigt ein Wachsabdruck, wie man ihn knackt.
 - **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
 - **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
@@ -72,6 +75,14 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <tr>
 <td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Zweiundzwanzig Seiten. Manche füllen sich erst sehr spät.</td>
 <td width="50%"><img src="docs/bilder/verloren.webp" alt="Ein riesiger Löschhut senkt sich über die Katze, ihre Karten verwehen"><br><b>Wenn ein Lauf endet</b><br>Der große Hut kommt. Und deine Karten verwehen.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/fahrplan-sternbilder.webp" alt="Der Bahnhof mit eingeschalteter Fahrplantafel und Sternbildern am Himmel"><br><b>Fahrplan und Sternbilder</b><br>Eine Regel für jeden Wochentag. Und über dem Bahnhof füllt sich der Himmel.</td>
+<td width="50%"><img src="docs/bilder/stiller-raum.webp" alt="Die Katze sitzt neben einer Spieluhr im Gewächshaus"><br><b>Stille Räume</b><br>Kurz durchatmen. Die Bewohner reden später darüber.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Gegnerbuch mit dem Wachsabdruck eines kleinen Löschers"><br><b>Wachsabdrücke</b><br>Die Bildnerin zeigt dir, wo jeder verwundbar ist.</td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -118,7 +129,7 @@ Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am
 | Bahn der Funken biegen | Rückruf halten, dann Pfeiltasten oder Maus |
 | Putzen (an Wasser oder Laterne), Spielzeug werfen | F |
 | Ansprechen, kaufen | E oder Enter |
-| Notruf, einmal im Lauf ab zwei Flammen | C |
+| Notruf, einmal im Lauf bei höchstens zwei Flammen | C |
 | Pause | P oder Esc |
 | Ton aus | M |
 
@@ -129,7 +140,8 @@ Ein Controller funktioniert auch.
 | System | So geht es |
 | --- | --- |
 | Windows | `Neunlicht.exe` laden und doppelklicken, nichts zu installieren. Zeigt Windows eine Warnung, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Das Spiel ist noch nicht signiert. |
-| Linux | `Neunlicht-linux.AppImage` laden, mit `chmod +x Neunlicht-linux.AppImage` ausführbar machen und starten. |
+| Linux (Debian, Ubuntu) | [`Neunlicht-linux.deb`](https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.deb) laden und mit `sudo apt install ./Neunlicht-linux.deb` installieren. |
+| Linux (alle) | `Neunlicht-linux.AppImage` laden, mit `chmod +x Neunlicht-linux.AppImage` ausführbar machen und starten. |
 | Mac und alle anderen | `neunlicht-browser.zip` laden, entpacken und `index.html` im Browser öffnen. |
 
 Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ kannst du sie als Text kopieren und auf ein anderes Gerät mitnehmen.
@@ -149,4 +161,4 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 
 Du darfst Neunlicht kostenlos herunterladen und spielen. Alle Rechte am Spiel bleiben vorbehalten, bitte lade es nicht woanders hoch und verkaufe es nicht. Neunlicht ist ein Arbeitstitel.
 
-Das Gemurmel der Bewohner stammt von [elevenlabs.io](https://elevenlabs.io). Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Electron](https://www.electronjs.org).
+Das Gemurmel der Bewohner stammt von [elevenlabs.io](https://elevenlabs.io). Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Tauri](https://tauri.app).
