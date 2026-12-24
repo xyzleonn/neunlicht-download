@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.40.1
+
+- Springen im Bahnhof, bevor ein Lauf begonnen hat, friert das Spiel nicht mehr ein
+- Das Spiel startet schneller: Die Musik lädt erst, wenn sie gebraucht wird
+- Kleine Korrektur an der Druckwelle der Bosse, damit die Lücke in jeder Richtung stimmt
+
 ## 0.40.0
 
 - Dein Schatten: Wo du zuletzt verloren hast, steht er mit deiner besten Karte. Er wirft dunkle Funken, lässt sie liegen und ruft sie zurück, genau wie du. Besiegst du ihn, bekommst du die Karte wieder. Oben am Weg leuchten seine Augen über dem Raum, in dem er wartet
