@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.36.0
+
+- Katzenecke: Ganz rechts am Bahnsteig geht es in den alten Gepäckraum, und der gehört jetzt deiner Katze. Du richtest ihn mit Fundstücken aus deinen Läufen ein
+- Fünfzehn Fundstücke, drei aus jeder Welt, vom Kratzbaum aus Rohren bis zum Mond am Faden. In jeder Welt liegt nach einem Kampf höchstens ein Päckchen. Es bleibt dir auch, wenn du den Lauf verlierst
+- Die Katze trägt jedes Stück auf dem Kopf und stellt oder hängt es dorthin, wo du willst. Was leuchtet, macht den Raum heller
+- In der Fundkiste siehst du, was dir noch fehlt und in welcher Welt es liegt
+- Einen Schlafplatz gibt es auch
+- Die Fundstücke sind nur zum Anschauen und ändern nichts an deinen Läufen. Im Speedrun fallen keine
+
 ## 0.35.0
 
 - Postkarte: Nach jedem Lauf malt dir das Spiel eine Karte mit deiner Katze, deinen gesammelten Karten und der Strecke, die du geschafft hast. Ein Klick am Ende eines Laufs zeigt sie groß

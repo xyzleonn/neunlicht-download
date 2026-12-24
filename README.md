@@ -44,6 +44,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
 - **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
 - **Postkarten:** Nach jedem Lauf gibt es ein gemaltes Bild mit deiner Katze, deinen Karten und deiner Strecke, in jeder Welt ein anderes, zum Speichern und Verschicken.
+- **Katzenecke:** Am Ende des Bahnsteigs richtest du deiner Katze ein eigenes Zimmer ein, mit fünfzehn Fundstücken aus deinen Läufen.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
@@ -98,6 +99,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <tr>
 <td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Gegnerbuch mit dem Wachsabdruck eines kleinen Löschers"><br><b>Wachsabdrücke</b><br>Die Bildnerin zeigt dir, wo jeder verwundbar ist.</td>
 <td width="50%"><img src="docs/bilder/postkarte.webp" alt="Postkarte aus dem Flutviertel: die Katze im gelben Regenmantel in einem umgedrehten Schirm, daneben ihre Karten"><br><b>Postkarten</b><br>Grüße von unterwegs, auch wenn es nicht gut lief.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/katzenecke.webp" alt="Ein kleiner Raum mit Teppich, Kratzbaum, Glühwürmchenglas, Rettungsring und Sternkarte, die Katze schläft im Körbchen"><br><b>Die Katzenecke</b><br>Alles gefunden, nichts gekauft. Wo es steht, bestimmst du.</td>
+<td width="50%"><img src="docs/bilder/fundkiste.webp" alt="Fenster mit fünfzehn Feldern, einige Fundstücke sind schon da, der Rest zeigt drei Fragezeichen"><br><b>Die Fundkiste</b><br>In jeder Welt liegen drei Stücke für dich.</td>
 </tr>
 </table>
 
@@ -190,6 +195,7 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Englische Fassung
 - [x] Gesprächskarten mit großen gezeichneten Figuren
 - [x] Postkarte nach jedem Lauf
+- [x] Katzenecke zum Einrichten
 
 ## Rechte
 
