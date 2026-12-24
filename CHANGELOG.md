@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.30.1
+
+- Das ganze Glaswerk ist neu gezeichnet, so detailliert wie die Gießerei und das Flutviertel
+- Der Spiegelträger trägt jetzt einen zerfransten Samtmantel und einen Prunkspiegel, der Scherbling besteht aus Buntglas, der Lehrling hat Lederhaube, Atemmaske und einen Korb voller Glaskugeln
+- Der Glasbläser hat einen geflickten Mantel, eine Schürze voller Werkzeug und ein Gestell mit Kolben und Laternen auf dem Rücken
+- Alle sechs Räume haben mehr zu zeigen: gemauerte Öfen, Dielen, Samtvorhänge, Kronleuchter, Schienen und ein rundes Fenster aus Buntglas im Boden des Kuppelsaals
+
 ## 0.30.0
 
 - Welt vier: das Glaswerk. Nach dem Fährmann gehst du nach Hause oder noch tiefer hinab, mit all deinen Karten
