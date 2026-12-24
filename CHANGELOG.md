@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.34.0
+
+- Gesprächskarten: Haben die Bewohner im Bahnhof etwas Neues zu erzählen, erscheinen sie groß gezeichnet neben ihrem Text. Danach reden sie wieder in der kleinen Sprechblase
+- Muldo stellt sich beim ersten Besuch im Laden vor
+- Die Karten gibt es auf Deutsch und Englisch, mit Tastatur, Maus, Controller und Touch. Überspringen geht jederzeit
+- Böden und Wände der ersten Welt und zwei Räume der Ruß-Gießerei sind feiner gezeichnet und passen jetzt zu den späteren Welten
+- Sternenfresser, Löschhaube, Käfig, Gärtnerin, Oberlöscher, Muldo, vier Bewohner und die Truhen im Schrein haben mehr Details bekommen
+
 ## 0.33.0
 
 - Das Spiel gibt es jetzt auch auf Englisch: Menüs, Karten, Dialoge, Geschichte, Gegnerbuch und die Schilder am Bahnhof

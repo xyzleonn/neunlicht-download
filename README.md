@@ -55,6 +55,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <td width="50%"><img src="docs/bilder/karten.webp" alt="Kartenauswahl mit drei Karten"><br><b>Karten</b><br>Zwölf Karten mit je drei Stufen. Manche verstärken sich gegenseitig.</td>
 </tr>
 <tr>
+<td width="50%"><img src="docs/bilder/gespraech.webp" alt="Die Bäckerin groß gezeichnet mit einem Brötchen in der Hand, daneben ihr Text"><br><b>Gespräche</b><br>Wer etwas Neues zu erzählen hat, kommt ganz nah heran.</td>
+<td width="50%"><img src="docs/bilder/muldo.webp" alt="Der Maulwurf Muldo groß gezeichnet mit Brille und Laterne in seinem Laden"><br><b>Muldo</b><br>Beim ersten Besuch stellt er sich vor. Danach will er nur noch deine Münzen.</td>
+</tr>
+<tr>
 <td width="50%"><img src="docs/bilder/laden.webp" alt="Muldos Laden mit sechs Waren"><br><b>Muldos Sack</b><br>Der Maulwurf Muldo verkauft Fundstücke. Für alle reichen die Münzen nie.</td>
 <td width="50%"><img src="docs/bilder/schrein.webp" alt="Schreinraum mit drei Truhen"><br><b>Schreine</b><br>Drei Truhen, aber nur eine lässt sich öffnen.</td>
 </tr>
@@ -88,7 +92,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/fahrplan-sternbilder.webp" alt="Der Bahnhof mit eingeschalteter Fahrplantafel und Sternbildern am Himmel"><br><b>Fahrplan und Sternbilder</b><br>Eine Regel für jeden Wochentag. Und über dem Bahnhof füllt sich der Himmel.</td>
-<td width="50%"><img src="docs/bilder/stiller-raum.webp" alt="Die Katze sitzt neben einer Spieluhr im Gewächshaus"><br><b>Stille Räume</b><br>Kurz durchatmen. Die Bewohner reden später darüber.</td>
+<td width="50%"><img src="docs/bilder/stiller-raum.webp" alt="Die Katze sitzt neben einer Spieluhr auf dem Katzenfriedhof"><br><b>Stille Räume</b><br>Kurz durchatmen. Die Bewohner reden später darüber.</td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Gegnerbuch mit dem Wachsabdruck eines kleinen Löschers"><br><b>Wachsabdrücke</b><br>Die Bildnerin zeigt dir, wo jeder verwundbar ist.</td>
@@ -182,6 +186,8 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Vierte Welt: das Glaswerk
 - [x] Fünfte Welt: der Turm
 - [x] Masterys, Overkill-Modus und Speedrun-Modus
+- [x] Englische Fassung
+- [x] Gesprächskarten mit großen gezeichneten Figuren
 
 ## Rechte
 
