@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.31.0
+
+- Welt fünf: der Turm. Nach dem Glasbläser gehst du nach Hause oder hinauf in den Turm, mit all deinen Karten
+- Dort ist es dunkel. Überall stehen Turmlampen, die ein Funke anzündet. Wer in ihrem Licht steht, nimmt mehr Schaden, aber jede Lampe brennt nur eine Weile
+- Drei neue Gegner: Der Dochtschneider knipst Lampen aus, die Turmwache ist nur im Licht verwundbar, die Turmeule stürzt herab und fällt geblendet herunter, wenn sie ins Licht gerät
+- Neuer Boss: der Lampenwärter. Er stößt mit seiner Stange zu, lässt Löschhüte fallen, zündet Dochte am Boden an, und irgendwann macht er alles dunkel
+- Sechs neue Räume und das Ereignis Glockenschlag
+- Ein neues gemaltes Bild und zwei neue Musikstücke
+- Das Gegnerbuch hat jetzt 31 Seiten, die Bestwerte zeigen auch Siege in Welt fünf, und der Endlosmodus wechselt durch alle fünf Welten
+
 ## 0.30.1
 
 - Das ganze Glaswerk ist neu gezeichnet, so detailliert wie die Gießerei und das Flutviertel

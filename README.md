@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
 
-<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · vier Welten spielbar · Deutsch</p>
+<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · fünf Welten spielbar · Deutsch</p>
 
 <p align="center">
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
@@ -28,7 +28,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 
 - **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
 - **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
-- **Vier Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel und zuletzt ins Glaswerk.
+- **Fünf Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel und ins Glaswerk. Am Ende geht es hinauf in den Turm.
 - **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
 - **Nachglühen:** Ein Funke, der länger liegt oder von der Wand abprallt, glüht kurz auf. Rufst du ihn genau dann zurück, knackt er Hüte und Rüstung doppelt so hart.
 - **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
@@ -58,7 +58,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
-<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Fünf Bosse</b><br>Oben warten der Oberlöscher oder die Gärtnerin, darunter die Wachs-Bildnerin, der Fährmann und ganz unten der Glasbläser.</td>
+<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Sechs Bosse</b><br>Am Anfang warten der Oberlöscher oder die Gärtnerin, tiefer die Wachs-Bildnerin, der Fährmann und der Glasbläser. Und im Turm der Lampenwärter.</td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/nachahmer.webp" alt="Der riesige Schatten der Katze läuft ihr hinterher"><br><b>Der Nachahmer</b><br>Dein eigener Schatten macht dir alles nach. Lock ihn auf die Stachelplatten.</td>
@@ -77,7 +77,11 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 <td width="50%"><img src="docs/bilder/glasblaeser.webp" alt="Der Glasbläser und drei Spiegelbilder von ihm unter bunten Fenstern"><br><b>Der Glasbläser</b><br>Viermal derselbe Mann. Nur einer wirft einen Schatten.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Siebenundzwanzig Seiten. Manche füllen sich erst sehr spät.</td>
+<td width="50%"><img src="docs/bilder/turm.webp" alt="Kampf in der dunklen Sternwarte zwischen brennenden Turmlampen, mit Turmwache, Turmeule und Dochtschneider"><br><b>Der Turm</b><br>Es ist finster. Zünd die Turmlampen an, denn in ihrem Licht trifft alles härter.</td>
+<td width="50%"><img src="docs/bilder/lampenwaerter.webp" alt="Der riesige Lampenwärter zielt mit seiner Stange auf die Katze"><br><b>Der Lampenwärter</b><br>Er will dich nicht besiegen. Er will, dass du nach Hause gehst.</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Einunddreißig Seiten. Manche füllen sich erst sehr spät.</td>
 <td width="50%"><img src="docs/bilder/verloren.webp" alt="Ein riesiger Löschhut senkt sich über die Katze, ihre Karten verwehen"><br><b>Wenn ein Lauf endet</b><br>Der große Hut kommt. Und deine Karten verwehen.</td>
 </tr>
 <tr>
@@ -122,6 +126,12 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 | Scherbling | huscht im Zickzack heran und zerfällt in zwei kleine |
 | Lehrling | bläst Glaskugeln. Schieß sie an, wenn seine Freunde daneben stehen |
 
+| Im Turm | Was sie tun |
+| --- | --- |
+| Dochtschneider | geht zu jeder brennenden Lampe und knipst sie aus. Genau dabei ist er am leichtesten zu treffen |
+| Turmwache | hält im Dunkeln fast alles ab. Lock sie ins Licht, dann klappt ihr Visier hoch |
+| Turmeule | stürzt von oben herab. Lampenlicht blendet sie, und sie fällt herunter |
+
 Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am Boden und verliert seinen Stab. Und das Wachs der Wachslinge brennt, wenn du hineinschießt.
 
 <p align="center"><img src="docs/bilder/gefaehrten.png" alt="Drei Gefährten: Rußling, Wachs-Maus und Funken-Greif"></p>
@@ -165,7 +175,7 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Zweite Welt: die Ruß-Gießerei
 - [x] Dritte Welt: das Flutviertel
 - [x] Vierte Welt: das Glaswerk
-- [ ] Weitere Welten
+- [x] Fünfte Welt: der Turm
 - [x] Masterys, Overkill-Modus und Speedrun-Modus
 
 ## Rechte
