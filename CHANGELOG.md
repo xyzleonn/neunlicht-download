@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.31.1
+
+- Jede der neun Lampen brennt jetzt aus einem anderen Grund. Jeder der sechs Bosse zündet genau eine an, ein zweiter Sieg über denselben Boss zählt nicht mehr
+- Drei Lampen findest du unterwegs: in der Licht-Jagd, beim Funkendieb und in einem stillen Raum
+- Alle neun Lampen, und damit das Ende der Geschichte, gibt es nur noch mit einem Sieg im Turm
+- Neu in der Sammlung und im Pausenmenü: „Neun Lampen“. Dort siehst du, welche brennen, und bekommst für jede dunkle einen Hinweis
+- Fehlt dir noch der Oberlöscher oder die Gärtnerin, wartet am Ende von Welt eins jetzt immer der, der dir fehlt
+- Bringst du mehrere Lampen auf einmal mit, wachen die Bewohner nacheinander auf
+- Alte Spielstände behalten ihre Bewohner. Was du schon geschafft hast, brennt weiter
+
 ## 0.31.0
 
 - Welt fünf: der Turm. Nach dem Glasbläser gehst du nach Hause oder hinauf in den Turm, mit all deinen Karten
