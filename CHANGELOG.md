@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.40.0
+
+- Dein Schatten: Wo du zuletzt verloren hast, steht er mit deiner besten Karte. Er wirft dunkle Funken, lässt sie liegen und ruft sie zurück, genau wie du. Besiegst du ihn, bekommst du die Karte wieder. Oben am Weg leuchten seine Augen über dem Raum, in dem er wartet
+- Sechs dunkle Karten: Kerzenfresser, Totengräber, Puppenspieler, Rastlose, Porzellanpuppe und Nachtwächter. Stark, aber jede hat einen Haken. Ab dem dritten Raum liegt manchmal eine davon dabei, höchstens drei passen in einen Lauf
+- Aufträge: Die Bewohner am Bahnhof bitten dich nacheinander um 15 kleine Gefallen. Dafür gibt es Münzen für den nächsten Lauf oder ein Stück für die Katzenecke. Wer etwas will, hat eine Sprechblase über dem Kopf, den Stand zeigt die Pause
+- Dunkle Räume und der Nachtwächter sind jetzt wirklich dunkel: Licht gibt es nur um die Katze und um alles, was brennt. Gegner sieht man erst, wenn sie ins Licht kommen. Ist der Raum geschafft, wird es hell
+- Neue Seite im Gegnerbuch
+- Gleich nach dem Intro steht jetzt da, was du vorhast: Hol die erste Lampe zurück. Der Hinweis auf die Docht-Schmiede kommt erst nach deinem ersten Lauf
+- An der Geschichte sind ein paar Stellen klarer und passen besser zusammen
+
 ## 0.39.0
 
 - Alle sechs Bosse haben jetzt eine Laufanimation, neue Angriffe und brüllen, wenn sie unter die Hälfte fallen

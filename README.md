@@ -16,7 +16,7 @@
 
 <img src="docs/bilder/katze.png" align="right" width="114" alt="Die Heldin: eine weiße Katze mit rotem Schal und brennendem Schwanz">
 
-Die Löscher haben in der ganzen Stadt das Licht ausgemacht. Alle neun Lampen sind dunkel, die Bewohner sind verschwunden. Nur eine kleine weiße Katze brennt noch, und zwar am Schwanz.
+In einer Nacht ging in der ganzen Stadt das Licht aus. Alle neun Lampen sind dunkel, die Bewohner sind verschwunden. Nur eine kleine weiße Katze brennt noch, und zwar am Schwanz.
 
 Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück und holst Raum für Raum das Licht nach Hause.
 
@@ -45,7 +45,10 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
 - **Postkarten:** Nach jedem Lauf gibt es ein gemaltes Bild mit deiner Katze, deinen Karten und deiner Strecke, in jeder Welt ein anderes, zum Speichern und Verschicken.
 - **Drei Räume im Bahnhof:** Links von der Halle liegt der Wartesaal, rechts Gleis neun. Klick auf ein Schild, und du bist sofort dort. Glühen seine Birnen, hat dort jemand etwas Neues zu erzählen.
-- **Katzenecke:** Am Ende des Bahnsteigs richtest du deiner Katze ein eigenes Zimmer ein, mit fünfzehn Fundstücken aus deinen Läufen.
+- **Katzenecke:** Hinter Gleis neun richtest du deiner Katze ein eigenes Zimmer ein, mit fünfzehn Fundstücken aus deinen Läufen.
+- **Dein Schatten:** Wo du zuletzt gefallen bist, wartet er mit deiner besten Karte. Besieg ihn und hol sie dir zurück.
+- **Dunkle Karten:** Sechs starke Karten, jede mit einem Haken.
+- **Aufträge:** Fünfzehn kleine Gefallen für die Bewohner am Bahnhof.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
@@ -197,6 +200,7 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Gesprächskarten mit großen gezeichneten Figuren
 - [x] Postkarte nach jedem Lauf
 - [x] Katzenecke zum Einrichten
+- [x] Dein Schatten, dunkle Karten und Aufträge
 
 ## Rechte
 
