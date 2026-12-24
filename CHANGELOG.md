@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.32.0
+
+- Perfekter Fang: Rufst du deine Funken zurück, zieht sich ein goldener Ring um die Katze zusammen. Drück den Rückruf noch einmal, wenn er sie trifft und weiß wird, und dein nächster Wurf wird ein riesiger Funke mit dreifachem Schaden
+- Mehrere perfekte Fänge hintereinander zählen als Serie, der Klang steigt mit jedem Fang. Verpasst du den Moment, passiert nichts Schlimmes
+- Türwahl: Einmal in jeder Welt stehen zwei Tore mit derselben Beute offen. Eins ist sicher. Hinter dem Tor mit Totenkopf und Dornen kommt in jeder Welle ein goldener Gegner, dafür gibt es zwei Karten statt einer oder doppelt so viele Münzen
+- Der perfekte Fang steht auch in der Steuerung unter Einstellungen
+
 ## 0.31.1
 
 - Jede der neun Lampen brennt jetzt aus einem anderen Grund. Jeder der sechs Bosse zündet genau eine an, ein zweiter Sieg über denselben Boss zählt nicht mehr

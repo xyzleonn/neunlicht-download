@@ -30,6 +30,8 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
 - **Fünf Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel und ins Glaswerk. Am Ende geht es hinauf in den Turm.
 - **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
+- **Perfekter Fang:** Drückst du den Rückruf noch einmal, genau wenn die Funken ankommen, wird dein nächster Wurf riesig.
+- **Türwahl:** Einmal je Welt hast du die Wahl zwischen einem sicheren Tor und einem gefährlichen mit doppelter Beute.
 - **Nachglühen:** Ein Funke, der länger liegt oder von der Wand abprallt, glüht kurz auf. Rufst du ihn genau dann zurück, knackt er Hüte und Rüstung doppelt so hart.
 - **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
 - **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
@@ -147,6 +149,7 @@ Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am
 | Springen | Leertaste oder linke Umschalttaste |
 | Funken zurückrufen | E, Q, Enter oder rechte Umschalttaste |
 | Bahn der Funken biegen | Rückruf halten, dann Pfeiltasten oder Maus |
+| Perfekter Fang | Rückruf noch einmal drücken, wenn der Ring die Katze trifft |
 | Putzen (an Wasser oder Laterne), Spielzeug werfen | F |
 | Ansprechen, kaufen | E oder Enter |
 | Notruf, einmal im Lauf bei höchstens zwei Flammen | C |
