@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.37.0
+
+- Gespräche bleiben reiner Text, wie in einer Visual Novel. Die Bäckerin klingt jetzt mit denselben leisen Tönen wie alle anderen, ihre Stimme von elevenlabs.io ist weg
+
 ## 0.36.0
 
 - Katzenecke: Ganz rechts am Bahnsteig geht es in den alten Gepäckraum, und der gehört jetzt deiner Katze. Du richtest ihn mit Fundstücken aus deinen Läufen ein

@@ -201,4 +201,4 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 
 Du darfst Neunlicht kostenlos herunterladen und spielen. Alle Rechte am Spiel bleiben vorbehalten, bitte lade es nicht woanders hoch und verkaufe es nicht. Neunlicht ist ein Arbeitstitel.
 
-Das Gemurmel der Bewohner stammt von [elevenlabs.io](https://elevenlabs.io). Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Tauri](https://tauri.app).
+Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Tauri](https://tauri.app).
