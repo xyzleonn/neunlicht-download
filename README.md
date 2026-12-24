@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
 
-<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · fünf Welten spielbar · Deutsch</p>
+<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · fünf Welten spielbar · Deutsch und Englisch</p>
 
 <p align="center">
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
@@ -157,6 +157,8 @@ Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am
 | Ton aus | M |
 
 Ein Controller funktioniert auch.
+
+Das Spiel gibt es auf Deutsch und Englisch. Es richtet sich nach der Sprache deines Geräts, umstellen kannst du sie unter Einstellungen → Spiel → Sprache.
 
 ## Loslegen
 

@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.33.0
+
+- Das Spiel gibt es jetzt auch auf Englisch: Menüs, Karten, Dialoge, Geschichte, Gegnerbuch und die Schilder am Bahnhof
+- Beim ersten Start richtet es sich nach der Sprache deines Geräts. Umstellen kannst du sie jederzeit unter Einstellungen → Spiel → Sprache
+- Spielstände und offene Läufe gelten in beiden Sprachen
+- Am quer gehaltenen Handy ragt die letzte Mastery nicht mehr über den Rahmen
+
 ## 0.32.0
 
 - Perfekter Fang: Rufst du deine Funken zurück, zieht sich ein goldener Ring um die Katze zusammen. Drück den Rückruf noch einmal, wenn er sie trifft und weiß wird, und dein nächster Wurf wird ein riesiger Funke mit dreifachem Schaden
