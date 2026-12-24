@@ -43,6 +43,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???. Später zeigt ein Wachsabdruck, wie man ihn knackt.
 - **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
 - **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
+- **Postkarten:** Nach jedem Lauf gibt es ein gemaltes Bild mit deiner Katze, deinen Karten und deiner Strecke, in jeder Welt ein anderes, zum Speichern und Verschicken.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
 <table>
@@ -96,7 +97,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 </tr>
 <tr>
 <td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Gegnerbuch mit dem Wachsabdruck eines kleinen Löschers"><br><b>Wachsabdrücke</b><br>Die Bildnerin zeigt dir, wo jeder verwundbar ist.</td>
-<td width="50%"></td>
+<td width="50%"><img src="docs/bilder/postkarte.webp" alt="Postkarte aus dem Flutviertel: die Katze im gelben Regenmantel in einem umgedrehten Schirm, daneben ihre Karten"><br><b>Postkarten</b><br>Grüße von unterwegs, auch wenn es nicht gut lief.</td>
 </tr>
 </table>
 
@@ -188,6 +189,7 @@ Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ 
 - [x] Masterys, Overkill-Modus und Speedrun-Modus
 - [x] Englische Fassung
 - [x] Gesprächskarten mit großen gezeichneten Figuren
+- [x] Postkarte nach jedem Lauf
 
 ## Rechte
 

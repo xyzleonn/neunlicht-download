@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.35.0
+
+- Postkarte: Nach jedem Lauf malt dir das Spiel eine Karte mit deiner Katze, deinen gesammelten Karten und der Strecke, die du geschafft hast. Ein Klick am Ende eines Laufs zeigt sie groß
+- Elf verschiedene Katzen: Jede Welt hat ihr eigenes Motiv, eins für den Sieg und eins für die Niederlage, dazu kommt der Endlosmodus. Schal und Flamme sehen aus wie bei deiner Katze
+- Du kannst sie speichern, kopieren oder am Handy direkt verschicken. Die Desktop-App legt sie unter Bilder/Neunlicht ab
+- Die Postkarte gibt es auf Deutsch und Englisch
+
 ## 0.34.0
 
 - Gesprächskarten: Haben die Bewohner im Bahnhof etwas Neues zu erzählen, erscheinen sie groß gezeichnet neben ihrem Text. Danach reden sie wieder in der kleinen Sprechblase
