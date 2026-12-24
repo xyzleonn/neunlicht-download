@@ -1,5 +1,29 @@
 # Änderungen
 
+## 0.39.0
+
+- Alle sechs Bosse haben jetzt eine Laufanimation, neue Angriffe und brüllen, wenn sie unter die Hälfte fallen
+- Fährmann: Taucht er unter sein Boot, steigt das Meer und füllt den Raum. Er rammt öfter, zieht einen Strudel auf und schleudert Wasser
+- Glasbläser: Seine Doppelgänger treten aus ihm heraus, laufen mit, schießen reihum, tauschen die Plätze und zerspringen einzeln. Dazu kommen glühende Strahlen
+- Oberlöscher: Sprung mit Druckwelle und eine Rußspirale. Gärtnerin: Dornenkranz mit Lücke und ein Blütenrad. Wachs-Bildnerin: wirft ihre Schere. Lampenwärter: Rundumschlag mit Welle
+- Treffer leuchten als Glut mit Funken und Rückstoß statt weiß aufzublitzen
+- Schwieriger: mehr Gegner, mehr Leben, kürzere Pausen der Bosse. Dämmerung bleibt der sanfte Einstieg
+- Weniger Karten: nur noch zwei Kartenräume je Welt, und der starke Raum kommt höchstens einmal je Welt
+
+## 0.38.0
+
+- Der Bahnhof hat jetzt drei Räume statt einem vollgestellten: die Halle, links den Wartesaal und rechts Gleis neun. Die Katzenecke liegt dahinter
+- Schnellwechsel: Ein Klick oder kurzes Antippen auf einen Wegweiser bringt dich sofort in den nächsten Raum
+- Blaue Emailleschilder an den Laternen zeigen den Weg. Glühen die Birnen daran, hat dort jemand etwas Neues für dich
+- Die Katze läuft im Bahnhof ein Drittel schneller und bleibt nicht mehr an unsichtbaren Ecken hängen
+- Es spricht immer nur, wer am nächsten steht. Texte und Knöpfe von vorhin bleiben nicht mehr stehen
+- Die Durchgänge gehen auch auf, während gerade jemand einzieht
+
+## 0.37.1
+
+- Postkarte: Die Überschrift hält jetzt immer Abstand zur Katze, auch zur Schneekugel im Glaswerk
+- Postkarte: Die Karten liegen weiter als Fächer unten im Bild, aber jetzt bleibt jeder Name lesbar. Ab sechs Karten schaut die hintere Hälfte über die vordere, und der Schal der Katze verdeckt keine mehr
+
 ## 0.37.0
 
 - Gespräche bleiben reiner Text, wie in einer Visual Novel. Die Bäckerin klingt jetzt mit denselben leisen Tönen wie alle anderen, ihre Stimme von elevenlabs.io ist weg

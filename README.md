@@ -44,6 +44,7 @@ Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück u
 - **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
 - **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
 - **Postkarten:** Nach jedem Lauf gibt es ein gemaltes Bild mit deiner Katze, deinen Karten und deiner Strecke, in jeder Welt ein anderes, zum Speichern und Verschicken.
+- **Drei Räume im Bahnhof:** Links von der Halle liegt der Wartesaal, rechts Gleis neun. Klick auf ein Schild, und du bist sofort dort. Glühen seine Birnen, hat dort jemand etwas Neues zu erzählen.
 - **Katzenecke:** Am Ende des Bahnsteigs richtest du deiner Katze ein eigenes Zimmer ein, mit fünfzehn Fundstücken aus deinen Läufen.
 - **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
 
