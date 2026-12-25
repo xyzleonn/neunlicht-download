@@ -1,209 +1,209 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: Eine weiße Katze mit brennendem Schwanz sitzt vor dem riesigen Löscher, daneben neun Straßenlampen"></p>
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Neunlicht: a white cat with a burning tail sits before the giant Snuffer, beside nine street lamps"></p>
 
-<p align="center"><b>Ein Pixel-Roguelike für Browser, Windows und Linux</b><br>Prototyp · fünf Welten spielbar · Deutsch und Englisch</p>
+<p align="center"><b>A pixel roguelike for browser, Windows, and Linux</b><br>Prototype · five worlds playable · English and German</p>
 
 <p align="center">
-<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Für Windows herunterladen"></a>
-<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.AppImage"><img src="docs/bilder/knopf-linux.svg" width="230" alt="Für Linux herunterladen"></a>
-<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip"><img src="docs/bilder/knopf-browser.svg" width="230" alt="Für Browser herunterladen"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.AppImage"><img src="docs/bilder/knopf-linux.svg" width="230" alt="Download for Linux"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip"><img src="docs/bilder/knopf-browser.svg" width="230" alt="Download for Browser"></a>
 </p>
 
-<p align="center"><sub>Am Mac nimmst du die Browser-Version: entpacken und <code>index.html</code> öffnen. · <a href="https://github.com/xyzleonn/neunlicht-download/releases">Alle Versionen</a></sub></p>
+<p align="center"><sub>On Mac, use the browser version: unzip and open <code>index.html</code>. · <a href="https://github.com/xyzleonn/neunlicht-download/releases">All releases</a></sub></p>
 
-<p align="center"><a href="#so-spielt-es-sich">Spiel</a> · <a href="#steuerung">Steuerung</a> · <a href="#wem-du-begegnest">Figuren</a> · <a href="#loslegen">Loslegen</a></p>
+<p align="center"><a href="#how-it-plays">Gameplay</a> · <a href="#controls">Controls</a> · <a href="#who-youll-meet">Characters</a> · <a href="#getting-started">Getting Started</a></p>
 
 ---
 
-<img src="docs/bilder/katze.png" align="right" width="114" alt="Die Heldin: eine weiße Katze mit rotem Schal und brennendem Schwanz">
+<img src="docs/bilder/katze.png" align="right" width="114" alt="The heroine: a white cat with a red scarf and a burning tail">
 
-In einer Nacht ging in der ganzen Stadt das Licht aus. Alle neun Lampen sind dunkel, die Bewohner sind verschwunden. Nur eine kleine weiße Katze brennt noch, und zwar am Schwanz.
+One night, the lights went out across the entire city. All nine lamps are dark, and the townsfolk have vanished. Only a small white cat still burns—at the tip of her tail.
 
-Du verschießt deine eigenen Funken, rufst sie mitten durch die Gegner zurück und holst Raum für Raum das Licht nach Hause.
+You fire your own sparks, recall them straight through enemies, and bring the light back home one room at a time.
 
 <br clear="right">
 
-## So spielt es sich
+## How It Plays
 
-<p align="center"><img src="docs/bilder/kampf.webp" width="100%" alt="Kurzer Kampf in der Pilzgrotte: Die Katze schießt Funken und ruft sie zurück"></p>
+<p align="center"><img src="docs/bilder/kampf.webp" width="100%" alt="Short fight in the Mushroom Grotto: the cat shoots sparks and recalls them"></p>
 
-- **Schießen und zurückrufen:** Deine Funken sind begrenzt. Sie bleiben liegen, bis du sie zurückholst, und treffen auf dem Rückweg noch einmal.
-- **Immer anders:** Acht Räume pro Welt. Hinter jedem Tor wartet eine andere Belohnung, und du suchst den Weg aus.
-- **Fünf Welten:** Nach jedem Boss gehst du mit deinem Sieg nach Hause oder steigst mit all deinen Karten tiefer hinab, erst in die Ruß-Gießerei, dann ins Flutviertel und ins Glaswerk. Am Ende geht es hinauf in den Turm.
-- **Bahnen biegen:** Hältst du den Rückruf, schnurrt die Katze, die Zeit wird langsamer, und du ziehst die Flugbahn deiner Funken in einen Bogen.
-- **Perfekter Fang:** Drückst du den Rückruf noch einmal, genau wenn die Funken ankommen, wird dein nächster Wurf riesig.
-- **Türwahl:** Einmal je Welt hast du die Wahl zwischen einem sicheren Tor und einem gefährlichen mit doppelter Beute.
-- **Nachglühen:** Ein Funke, der länger liegt oder von der Wand abprallt, glüht kurz auf. Rufst du ihn genau dann zurück, knackt er Hüte und Rüstung doppelt so hart.
-- **Schwüre:** Am Altar im Schreinraum versprichst du dich der Gier, dem Wind oder dem Übermut. Jeder Schwur gibt viel und nimmt etwas.
-- **Vier Flammen:** In der Docht-Schmiede wechselst du zwischen normaler Flamme, Doppel-Docht, Pech-Feuer und Geister-Blau.
-- **Drei Schwierigkeiten und Overkill:** Dämmerung, Nacht, Finsternis. Wer Finsternis schafft, öffnet Overkill mit neun Stufen, und jede bringt eine Regel mehr.
-- **Neun Leben:** Zündest du im Bahnhof den Katzenschrein an, startest du mit neun Flammen, aber ohne jede Heilung. Mit jedem verlorenen Leben schrumpft die Katze.
-- **Endlos und Speedrun:** Im Endlosmodus wird es jede Runde fieser. Im Speedrun sind Räume und Karten fest, und die Uhr läuft.
-- **Notrufe:** Einmal im Lauf rufst du den Bewohner, dessen Mitbringsel du trägst, sobald du höchstens zwei Flammen hast. Jede Hilfe hat einen Haken.
-- **Stille Räume:** Hinter manchem Tor wartet kein Kampf, nur eine Spieluhr oder eine Laterne für deinen Zettel.
-- **Gegnerbuch:** Wen du besiegst, der landet mit Bild und Tipp im Buch. Der Rest bleibt ein ???. Später zeigt ein Wachsabdruck, wie man ihn knackt.
-- **Fahrplan:** Jeder Wochentag hat seine eigene Regel. Schalte die Tafel im Bahnhof ein, wenn du danach fahren willst.
-- **Sternbilder:** Wer im Endlosmodus weit kommt, malt mit Sternensplittern den Himmel über dem Bahnhof aus.
-- **Postkarten:** Nach jedem Lauf gibt es ein gemaltes Bild mit deiner Katze, deinen Karten und deiner Strecke, in jeder Welt ein anderes, zum Speichern und Verschicken.
-- **Drei Räume im Bahnhof:** Links von der Halle liegt der Wartesaal, rechts Gleis neun. Klick auf ein Schild, und du bist sofort dort. Glühen seine Birnen, hat dort jemand etwas Neues zu erzählen.
-- **Katzenecke:** Hinter Gleis neun richtest du deiner Katze ein eigenes Zimmer ein, mit fünfzehn Fundstücken aus deinen Läufen.
-- **Dein Schatten:** Wo du zuletzt gefallen bist, wartet er mit deiner besten Karte. Besieg ihn und hol sie dir zurück.
-- **Dunkle Karten:** Sechs starke Karten, jede mit einem Haken.
-- **Aufträge:** Fünfzehn kleine Gefallen für die Bewohner am Bahnhof.
-- **Masterys:** Fünfzehn Aufgaben schalten Schals, neue Spielweisen und goldene Karten frei.
+- **Shoot and recall:** Your sparks are limited. They stay where they land until you pull them back, hitting enemies a second time on the return trip.
+- **Always different:** Eight rooms per world. Every door leads to a different reward, and you choose the path.
+- **Five worlds:** After each boss, you can head home with your win or descend deeper with all your cards—first into the Soot Foundry, then the Flood Quarter and the Glassworks, and finally up into the Tower.
+- **Bend the arc:** Hold recall and the cat purrs, time slows down, and you curve the path of your returning sparks.
+- **Perfect catch:** Tap recall again right as the sparks arrive to make your next throw huge.
+- **Door choice:** Once per world, choose between a safe door and a dangerous one with double rewards.
+- **Afterglow:** A spark that sits for a moment or bounces off a wall glows briefly. Recall it then to crack hats and armor twice as hard.
+- **Oaths:** At the shrine altar, pledge yourself to Greed, Wind, or Hubris. Every oath gives a lot and takes something back.
+- **Four flames:** At the Wick Forge, switch between normal flame, Twin Wick, Pitch Fire, and Ghost Blue.
+- **Three difficulties and Overkill:** Dusk, Night, Darkness. Clear Darkness to unlock Overkill with nine tiers, each adding another rule.
+- **Nine lives:** Light the cat shrine in the station to start with nine flames and zero healing. Each life lost makes the cat shrink.
+- **Endless and speedrun:** Endless mode gets nastier every loop. Speedrun fixes rooms and cards and starts the clock.
+- **Distress calls:** Once per run, when you are down to two flames or fewer, call on the resident whose keepsake you carry. Every favor has a catch.
+- **Quiet rooms:** Some doors lead to no fight at all—just a music box or a lantern for your notes.
+- **Bestiary:** Every enemy you defeat goes into the book with an illustration and a tip. The rest stay `???`. Later, a wax cast reveals how to break them.
+- **Timetable:** Each day of the week has its own rule. Flip the board on at the station when you want to play by it.
+- **Constellations:** Push far in Endless mode to paint the sky above the station with star shards.
+- **Postcards:** After every run, you get a painted card showing your cat, your cards, and your route—different in every world—ready to save and share.
+- **Three station rooms:** To the left of the main hall is the Waiting Room; to the right, Platform Nine. Click a sign to jump straight there. If its bulbs glow, someone has something new to say.
+- **Cat Corner:** Behind Platform Nine, decorate a room of your own with fifteen keepsakes found across your runs.
+- **Your shadow:** Where you last fell, your shadow waits with your best card. Beat it to win the card back.
+- **Dark cards:** Six powerful cards, each with a catch.
+- **Errands:** Fifteen small favors for the residents at the station.
+- **Masteries:** Fifteen challenges that unlock scarves, new playstyles, and golden cards.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/bilder/intro1.webp" alt="Gemaltes Bild: eine Stadt unter der Erde mit neun brennenden Lampen"><br><b>Eine Stadt, die nie dunkel wurde</b><br>Bis einer in einer Nacht alle Lampen löschte. Gemalte Szenen erzählen, warum.</td>
-<td width="50%"><img src="docs/bilder/intro5.webp" alt="Gemaltes Bild: die weiße Katze mit brennendem Schwanz im dunklen Bahnhof"><br><b>Nur eine Flamme hatte er vergessen</b><br>Jede der neun Lampen geht nur einmal an, und jede woanders. Je mehr brennen, desto mehr erzählen dir die Bewohner.</td>
+<td width="50%"><img src="docs/bilder/intro1.webp" alt="Painted scene: an underground city with nine lit street lamps"><br><b>A city that never grew dark</b><br>Until someone snuffed every lamp in a single night. Painted scenes tell why.</td>
+<td width="50%"><img src="docs/bilder/intro5.webp" alt="Painted scene: the white cat with a burning tail in the dark station"><br><b>He forgot just one flame</b><br>Each of the nine lamps lights only once, and each in a different place. The more that burn, the more the residents tell you.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/bahnhof.webp" alt="Der Bahnhof mit Bäckerei, Uhrenladen und Katze"><br><b>Der alte Bahnhof</b><br>Dein Zuhause zwischen den Runs. Jeder gerettete Bewohner macht ihn heller.</td>
-<td width="50%"><img src="docs/bilder/karten.webp" alt="Kartenauswahl mit drei Karten"><br><b>Karten</b><br>Zwölf Karten mit je drei Stufen. Manche verstärken sich gegenseitig.</td>
+<td width="50%"><img src="docs/bilder/bahnhof.webp" alt="The station with bakery, clock shop, and cat"><br><b>The Old Station</b><br>Your home between runs. Every resident you rescue makes it brighter.</td>
+<td width="50%"><img src="docs/bilder/karten.webp" alt="Card selection screen with three cards"><br><b>Cards</b><br>Twelve cards with three levels each. Some amplify one another.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/gespraech.webp" alt="Die Bäckerin groß gezeichnet mit einem Brötchen in der Hand, daneben ihr Text"><br><b>Gespräche</b><br>Wer etwas Neues zu erzählen hat, kommt ganz nah heran.</td>
-<td width="50%"><img src="docs/bilder/muldo.webp" alt="Der Maulwurf Muldo groß gezeichnet mit Brille und Laterne in seinem Laden"><br><b>Muldo</b><br>Beim ersten Besuch stellt er sich vor. Danach will er nur noch deine Münzen.</td>
+<td width="50%"><img src="docs/bilder/gespraech.webp" alt="Large portrait of the baker holding a bread roll beside her dialogue"><br><b>Conversations</b><br>Whenever someone has something new to say, they step right up close.</td>
+<td width="50%"><img src="docs/bilder/muldo.webp" alt="Large portrait of Muldo the mole wearing glasses and holding a lantern in his shop"><br><b>Muldo</b><br>On your first visit he introduces himself. After that, he just wants your coins.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/laden.webp" alt="Muldos Laden mit sechs Waren"><br><b>Muldos Sack</b><br>Der Maulwurf Muldo verkauft Fundstücke. Für alle reichen die Münzen nie.</td>
-<td width="50%"><img src="docs/bilder/schrein.webp" alt="Schreinraum mit drei Truhen"><br><b>Schreine</b><br>Drei Truhen, aber nur eine lässt sich öffnen.</td>
+<td width="50%"><img src="docs/bilder/laden.webp" alt="Muldo's shop with six items for sale"><br><b>Muldo's Sack</b><br>Muldo the mole sells curiosities. You never have enough coins for all of them.</td>
+<td width="50%"><img src="docs/bilder/schrein.webp" alt="Shrine room with three chests"><br><b>Shrines</b><br>Three chests, but only one will open.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="Der Sternenfresser greift nach den Lampen"><br><b>Licht-Jagd</b><br>Der Sternenfresser stiehlt die Lichter. Dein Rückruf schneidet seine Arme ab.</td>
-<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Kampf gegen den Oberlöscher"><br><b>Sechs Bosse</b><br>Am Anfang warten der Oberlöscher oder die Gärtnerin, tiefer die Wachs-Bildnerin, der Fährmann und der Glasbläser. Und im Turm der Lampenwärter.</td>
+<td width="50%"><img src="docs/bilder/licht-jagd.webp" alt="The Star-Eater reaching for the lamps"><br><b>Light Hunt</b><br>The Star-Eater steals the lights. Your recall slices off its arms.</td>
+<td width="50%"><img src="docs/bilder/oberloescher.webp" alt="Boss fight against the Chief Snuffer"><br><b>Six bosses</b><br>At the start wait the Chief Snuffer or the Gardener; deeper down, the Wax Sculptor, the Ferryman, and the Glassblower. And in the Tower, the Lamplighter.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/nachahmer.webp" alt="Der riesige Schatten der Katze läuft ihr hinterher"><br><b>Der Nachahmer</b><br>Dein eigener Schatten macht dir alles nach. Lock ihn auf die Stachelplatten.</td>
-<td width="50%"><img src="docs/bilder/schwur.webp" alt="Fenster mit den drei Schwüren Gier, Wind und Übermut"><br><b>Altar der Schwüre</b><br>Drei Versprechen, eins pro Run.</td>
+<td width="50%"><img src="docs/bilder/nachahmer.webp" alt="The giant shadow of the cat chasing after her"><br><b>The Mimic</b><br>Your own shadow copies your every move. Lure it onto the spike plates.</td>
+<td width="50%"><img src="docs/bilder/schwur.webp" alt="Window showing the three oaths: Greed, Wind, and Hubris"><br><b>Altar of Oaths</b><br>Three promises, one per run.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/giesserei.webp" alt="Kampf in der Gießhalle gegen Schmelzer, Asche-Krabbler und Lore"><br><b>Die Ruß-Gießerei</b><br>Rußhaufen ersticken deine Funken. Drei auf einmal, und sie fliegen in die Luft.</td>
-<td width="50%"><img src="docs/bilder/bildnerin.webp" alt="Die Wachs-Bildnerin öffnet ihre riesige Schere über der Katze"><br><b>Die Wachs-Bildnerin</b><br>Sie gießt dich in Wachs ab. Aber Wachs brennt.</td>
+<td width="50%"><img src="docs/bilder/giesserei.webp" alt="Fight in the foundry hall against Smelter, Ash Crawler, and Minecart"><br><b>The Soot Foundry</b><br>Soot piles smother your sparks. Three at once and they blow up.</td>
+<td width="50%"><img src="docs/bilder/bildnerin.webp" alt="The Wax Sculptor raising her giant shears above the cat"><br><b>The Wax Sculptor</b><br>She casts you in wax. But wax burns.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/flutviertel.webp" alt="Kampf in der Kanalgasse gegen Taucher, Einsiedler und Schirmqualle"><br><b>Das Flutviertel</b><br>Die Strömung trägt deine Funken fort. Ruf sie, bevor sie verschwinden.</td>
-<td width="50%"><img src="docs/bilder/faehrmann.webp" alt="Der Fährmann mit umgedrehtem Boot auf dem Rücken schickt Flutwellen über den Anleger"><br><b>Der Fährmann</b><br>Er bringt jeden hinüber. Nur keinen zurück.</td>
+<td width="50%"><img src="docs/bilder/flutviertel.webp" alt="Fight in the canal alley against Diver, Hermit, and Umbrella Jelly"><br><b>The Flood Quarter</b><br>The current sweeps your sparks away. Call them back before they vanish.</td>
+<td width="50%"><img src="docs/bilder/faehrmann.webp" alt="The Ferryman carrying an overturned boat sends tidal waves across the pier"><br><b>The Ferryman</b><br>He carries everyone across. Nobody back.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/glaswerk.webp" alt="Kampf im Spiegelsaal gegen Spiegelträger, Lehrling und Scherblinge"><br><b>Das Glaswerk</b><br>Schieß über einen Spiegel, und dein Funke trifft doppelt so hart.</td>
-<td width="50%"><img src="docs/bilder/glasblaeser.webp" alt="Der Glasbläser und drei Spiegelbilder von ihm unter bunten Fenstern"><br><b>Der Glasbläser</b><br>Viermal derselbe Mann. Nur einer wirft einen Schatten.</td>
+<td width="50%"><img src="docs/bilder/glaswerk.webp" alt="Fight in the mirror hall against Mirror-Bearer, Apprentice, and Shards"><br><b>The Glassworks</b><br>Bank a shot off a mirror and your spark hits twice as hard.</td>
+<td width="50%"><img src="docs/bilder/glasblaeser.webp" alt="The Glassblower and three reflections beneath stained-glass windows"><br><b>The Glassblower</b><br>Four copies of the same man. Only one casts a shadow.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/turm.webp" alt="Kampf in der dunklen Sternwarte zwischen brennenden Turmlampen, mit Turmwache, Turmeule und Dochtschneider"><br><b>Der Turm</b><br>Es ist finster. Zünd die Turmlampen an, denn in ihrem Licht trifft alles härter.</td>
-<td width="50%"><img src="docs/bilder/lampenwaerter.webp" alt="Der riesige Lampenwärter zielt mit seiner Stange auf die Katze"><br><b>Der Lampenwärter</b><br>Er will dich nicht besiegen. Er will, dass du nach Hause gehst.</td>
+<td width="50%"><img src="docs/bilder/turm.webp" alt="Fight in the dark observatory among lit tower lamps with Tower Guard, Tower Owl, and Wick Cutter"><br><b>The Tower</b><br>It is pitch dark. Light the tower lamps—in their glow, everything hits harder.</td>
+<td width="50%"><img src="docs/bilder/lampenwaerter.webp" alt="The giant Lamplighter aiming his pole at the cat"><br><b>The Lamplighter</b><br>He doesn't want to defeat you. He just wants you to go home.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Aufgeschlagenes Gegnerbuch mit bekannten und grauen Gegnern"><br><b>Das Gegnerbuch</b><br>Einunddreißig Seiten. Manche füllen sich erst sehr spät.</td>
-<td width="50%"><img src="docs/bilder/verloren.webp" alt="Ein riesiger Löschhut senkt sich über die Katze, ihre Karten verwehen"><br><b>Wenn ein Lauf endet</b><br>Der große Hut kommt. Und deine Karten verwehen.</td>
+<td width="50%"><img src="docs/bilder/gegnerbuch.webp" alt="Open bestiary showing discovered and silhouetted enemies"><br><b>The Bestiary</b><br>Thirty-one pages. Some fill in very late.</td>
+<td width="50%"><img src="docs/bilder/verloren.webp" alt="A giant snuffer hat lowers over the cat as her cards scatter"><br><b>When a run ends</b><br>The big hat comes down, and your cards blow away.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/fahrplan-sternbilder.webp" alt="Der Bahnhof mit eingeschalteter Fahrplantafel und Sternbildern am Himmel"><br><b>Fahrplan und Sternbilder</b><br>Eine Regel für jeden Wochentag. Und über dem Bahnhof füllt sich der Himmel.</td>
-<td width="50%"><img src="docs/bilder/stiller-raum.webp" alt="Die Katze sitzt neben einer Spieluhr auf dem Katzenfriedhof"><br><b>Stille Räume</b><br>Kurz durchatmen. Die Bewohner reden später darüber.</td>
+<td width="50%"><img src="docs/bilder/fahrplan-sternbilder.webp" alt="The station with the timetable board switched on and constellations overhead"><br><b>Timetable & Constellations</b><br>A rule for every day of the week, and a sky that fills up above the station.</td>
+<td width="50%"><img src="docs/bilder/stiller-raum.webp" alt="The cat sits beside a music box in the cat cemetery"><br><b>Quiet Rooms</b><br>Catch your breath. The residents will talk about it later.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Gegnerbuch mit dem Wachsabdruck eines kleinen Löschers"><br><b>Wachsabdrücke</b><br>Die Bildnerin zeigt dir, wo jeder verwundbar ist.</td>
-<td width="50%"><img src="docs/bilder/postkarte.webp" alt="Postkarte aus dem Flutviertel: die Katze im gelben Regenmantel in einem umgedrehten Schirm, daneben ihre Karten"><br><b>Postkarten</b><br>Grüße von unterwegs, auch wenn es nicht gut lief.</td>
+<td width="50%"><img src="docs/bilder/wachsabdruck.webp" alt="Bestiary showing the wax cast of a small Snuffer"><br><b>Wax Casts</b><br>The Sculptor shows you where each enemy is vulnerable.</td>
+<td width="50%"><img src="docs/bilder/postkarte.webp" alt="Postcard from the Flood Quarter: the cat in a yellow raincoat inside an upside-down umbrella beside her cards"><br><b>Postcards</b><br>Greetings from the road, even when things go sideways.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/bilder/katzenecke.webp" alt="Ein kleiner Raum mit Teppich, Kratzbaum, Glühwürmchenglas, Rettungsring und Sternkarte, die Katze schläft im Körbchen"><br><b>Die Katzenecke</b><br>Alles gefunden, nichts gekauft. Wo es steht, bestimmst du.</td>
-<td width="50%"><img src="docs/bilder/fundkiste.webp" alt="Fenster mit fünfzehn Feldern, einige Fundstücke sind schon da, der Rest zeigt drei Fragezeichen"><br><b>Die Fundkiste</b><br>In jeder Welt liegen drei Stücke für dich.</td>
+<td width="50%"><img src="docs/bilder/katzenecke.webp" alt="A small room with rug, scratching post, firefly jar, lifebuoy, and star chart, with the cat asleep in her basket"><br><b>Cat Corner</b><br>All found, nothing bought. You decide where it goes.</td>
+<td width="50%"><img src="docs/bilder/fundkiste.webp" alt="Window with fifteen slots, some filled with keepsakes and the rest showing three question marks"><br><b>The Keepsake Box</b><br>Three pieces wait for you in every world.</td>
 </tr>
 </table>
 
-## Wem du begegnest
+## Who You'll Meet
 
-<p align="center"><img src="docs/bilder/gegner.png" alt="Fünf Gegner: kleiner Löscher, Funkenmotte, Wachsling, Puster und großer Löscher"></p>
+<p align="center"><img src="docs/bilder/gegner.png" alt="Five enemies: small Snuffer, Spark Moth, Waxling, Puffer, and big Snuffer"></p>
 
-| Gegner | Was sie tun |
+| Enemy | What they do |
 | --- | --- |
-| Löscher | jagen dich, im Kleinen wie im Großen |
-| Funkenmotte | frisst Funken, die du liegen lässt |
-| Wachsling | hinterlässt Pfützen und teilt sich |
-| Puster | bläst dich und deine Funken weg |
-| Funkendieb | stopft liegende Funken in seinen Sack und rennt kichernd zu seinem Loch |
+| Snuffer | chases you, in both small and large varieties |
+| Spark Moth | eats sparks you leave lying around |
+| Waxling | leaves puddles behind and splits |
+| Puffer | blows you and your sparks away |
+| Spark Thief | stuffs loose sparks into its sack and bolts giggling to its hole |
 
-<p align="center"><img src="docs/bilder/gegner2.png" alt="Asche-Krabbler, Schmelzer, Lore und die Wachs-Bildnerin"></p>
+<p align="center"><img src="docs/bilder/gegner2.png" alt="Ash Crawler, Smelter, Minecart, and the Wax Sculptor"></p>
 
-| In der Gießerei | Was sie tun |
+| In the Foundry | What they do |
 | --- | --- |
-| Asche-Krabbler | gräbt sich heran. Ein liegender Funke treibt ihn heraus |
-| Schmelzer | ist vorn aus Eisen. Triff ihn von hinten, mit dem Rückruf oder wenn er schöpft |
-| Lore | rast geradeaus. Locke sie gegen eine Wand, dann nimmt sie doppelten Schaden |
+| Ash Crawler | burrows toward you. A resting spark flushes it out |
+| Smelter | armored in iron up front. Hit it from behind, on the recall, or while it scoops |
+| Minecart | charges in a straight line. Lure it into a wall for double damage |
 
-| Im Flutviertel | Was sie tun |
+| In the Flood Quarter | What they do |
 | --- | --- |
-| Taucher | zieht dich mit der Harpune heran. Triff das Seil, dann taumelt er |
-| Einsiedler | verkriecht sich in seiner Laterne. Der Rückruf zerrt ihn heraus |
-| Schirmqualle | zieht sich zusammen und stößt zu |
+| Diver | reels you in with a harpoon. Hit the rope to stagger it |
+| Hermit | hides inside its lantern. Your recall yanks it out |
+| Umbrella Jelly | contracts and lunges forward |
 
-| Im Glaswerk | Was sie tun |
+| In the Glassworks | What they do |
 | --- | --- |
-| Spiegelträger | wirft jeden Funken zurück, der von vorn kommt. Triff ihn über einen Spiegel oder von hinten |
-| Scherbling | huscht im Zickzack heran und zerfällt in zwei kleine |
-| Lehrling | bläst Glaskugeln. Schieß sie an, wenn seine Freunde daneben stehen |
+| Mirror-Bearer | reflects any spark coming from the front. Hit it via a mirror or from behind |
+| Shard | darts in zigzags and splits into two smaller ones |
+| Apprentice | blows glass orbs. Shoot them while its allies stand nearby |
 
-| Im Turm | Was sie tun |
+| In the Tower | What they do |
 | --- | --- |
-| Dochtschneider | geht zu jeder brennenden Lampe und knipst sie aus. Genau dabei ist er am leichtesten zu treffen |
-| Turmwache | hält im Dunkeln fast alles ab. Lock sie ins Licht, dann klappt ihr Visier hoch |
-| Turmeule | stürzt von oben herab. Lampenlicht blendet sie, und sie fällt herunter |
+| Wick Cutter | walks to every lit lamp and snuffs it out. Easiest to hit right then |
+| Tower Guard | blocks almost everything in the dark. Lure it into the light to flip its visor up |
+| Tower Owl | dives from above. Lamplight blinds it and knocks it down |
 
-Löscher verlieren beim Rückruf ihren Hut. Wer darüber stolpert, liegt kurz am Boden und verliert seinen Stab. Und das Wachs der Wachslinge brennt, wenn du hineinschießt.
+Snuffers lose their hats when hit by a recall. Any that trip over one drop briefly and lose their staff. And Waxling wax catches fire if you shoot into it.
 
-<p align="center"><img src="docs/bilder/gefaehrten.png" alt="Drei Gefährten: Rußling, Wachs-Maus und Funken-Greif"></p>
+<p align="center"><img src="docs/bilder/gefaehrten.png" alt="Three companions: Sootling, Wax Mouse, and Spark Griffin"></p>
 
-**Gefährten** sitzen in Käfigen. Schießt du einen auf, begleitet er dich bis zum Ende des Runs: Rußling, Wachs-Maus oder Funken-Greif.
+**Companions** wait in cages. Shoot one open and it fights beside you for the rest of the run: Sootling, Wax Mouse, or Spark Griffin.
 
-## Steuerung
+## Controls
 
-| Aktion | Tasten |
+| Action | Keys |
 | --- | --- |
-| Laufen | W A S D |
-| Schießen | Pfeiltasten oder Maus |
-| Springen | Leertaste oder linke Umschalttaste |
-| Funken zurückrufen | E, Q, Enter oder rechte Umschalttaste |
-| Bahn der Funken biegen | Rückruf halten, dann Pfeiltasten oder Maus |
-| Perfekter Fang | Rückruf noch einmal drücken, wenn der Ring die Katze trifft |
-| Putzen (an Wasser oder Laterne), Spielzeug werfen | F |
-| Ansprechen, kaufen | E oder Enter |
-| Notruf, einmal im Lauf bei höchstens zwei Flammen | C |
-| Pause | P oder Esc |
-| Ton aus | M |
+| Move | W A S D |
+| Shoot | Arrow keys or mouse |
+| Jump | Space or Left Shift |
+| Recall sparks | E, Q, Enter, or Right Shift |
+| Bend spark path | Hold recall, then arrow keys or mouse |
+| Perfect catch | Tap recall again when the ring reaches the cat |
+| Groom (by water or lantern), throw toy | F |
+| Talk, buy | E or Enter |
+| Distress call (once per run at ≤ 2 flames) | C |
+| Pause | P or Esc |
+| Mute | M |
 
-Ein Controller funktioniert auch.
+Controllers are supported too.
 
-Das Spiel gibt es auf Deutsch und Englisch. Es richtet sich nach der Sprache deines Geräts, umstellen kannst du sie unter Einstellungen → Spiel → Sprache.
+The game is available in English and German. It follows your device language, and you can switch anytime under Settings → Game → Language.
 
-## Loslegen
+## Getting Started
 
-| System | So geht es |
+| System | Instructions |
 | --- | --- |
-| Windows | `Neunlicht.exe` laden und doppelklicken, nichts zu installieren. Zeigt Windows eine Warnung, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Das Spiel ist noch nicht signiert. |
-| Linux (Debian, Ubuntu) | [`Neunlicht-linux.deb`](https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.deb) laden und mit `sudo apt install ./Neunlicht-linux.deb` installieren. |
-| Linux (alle) | `Neunlicht-linux.AppImage` laden, mit `chmod +x Neunlicht-linux.AppImage` ausführbar machen und starten. |
-| Mac und alle anderen | `neunlicht-browser.zip` laden, entpacken und `index.html` im Browser öffnen. |
+| Windows | Download `Neunlicht.exe` and double-click—no installation needed. If Windows shows a warning, click "More info" and then "Run anyway". The app is not signed yet. |
+| Linux (Debian, Ubuntu) | Download [`Neunlicht-linux.deb`](https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.deb) and install with `sudo apt install ./Neunlicht-linux.deb`. |
+| Linux (other) | Download `Neunlicht-linux.AppImage`, run `chmod +x Neunlicht-linux.AppImage`, and launch it. |
+| Mac and everything else | Download `neunlicht-browser.zip`, unzip, and open `index.html` in your browser. |
 
-Deine Spielstände bleiben auf deinem Gerät. Im Menü unter „Spielstände“ kannst du sie als Text kopieren und auf ein anderes Gerät mitnehmen.
+Your saves stay on your device. Under "Saves" in the menu, you can copy them as text to move them to another device.
 
-## Wie es weitergeht
+## Roadmap
 
-- [x] Erste Welt mit elf Räumen, zwei Bossen, Karten, Laden und Schreinen
-- [x] Eigene Musik und Effekte
-- [x] Browser-Version, Windows- und Linux-App
-- [x] Geschichte und Dialoge
-- [x] Zweite Welt: die Ruß-Gießerei
-- [x] Dritte Welt: das Flutviertel
-- [x] Vierte Welt: das Glaswerk
-- [x] Fünfte Welt: der Turm
-- [x] Masterys, Overkill-Modus und Speedrun-Modus
-- [x] Englische Fassung
-- [x] Gesprächskarten mit großen gezeichneten Figuren
-- [x] Postkarte nach jedem Lauf
-- [x] Katzenecke zum Einrichten
-- [x] Dein Schatten, dunkle Karten und Aufträge
+- [x] First world with eleven rooms, two bosses, cards, shop, and shrines
+- [x] Original music and sound effects
+- [x] Browser version, Windows app, and Linux app
+- [x] Story and dialogue
+- [x] Second world: the Soot Foundry
+- [x] Third world: the Flood Quarter
+- [x] Fourth world: the Glassworks
+- [x] Fifth world: the Tower
+- [x] Masteries, Overkill mode, and speedrun mode
+- [x] English translation
+- [x] Dialogue cards with large illustrated characters
+- [x] Postcard after every run
+- [x] Decoratable Cat Corner
+- [x] Your shadow, dark cards, and errands
 
-## Rechte
+## Rights
 
-Du darfst Neunlicht kostenlos herunterladen und spielen. Alle Rechte am Spiel bleiben vorbehalten, bitte lade es nicht woanders hoch und verkaufe es nicht. Neunlicht ist ein Arbeitstitel.
+You may download and play Neunlicht for free. All rights to the game are reserved; please do not re-upload or sell it elsewhere. Neunlicht is a working title.
 
-Die Schriften Grenze und Pixelify Sans stehen unter der SIL Open Font License, die Texte liegen in [lizenzen](lizenzen). Die Apps laufen mit [Tauri](https://tauri.app).
+The Grenze and Pixelify Sans fonts are licensed under the SIL Open Font License; the license texts are in [lizenzen](lizenzen). The desktop apps are built with [Tauri](https://tauri.app).
