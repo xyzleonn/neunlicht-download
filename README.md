@@ -5,10 +5,10 @@
 <p align="center">
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht.exe"><img src="docs/bilder/knopf-windows.svg" width="230" alt="Download for Windows"></a>
 <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.AppImage"><img src="docs/bilder/knopf-linux.svg" width="230" alt="Download for Linux"></a>
-<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip"><img src="docs/bilder/knopf-browser.svg" width="230" alt="Download for Browser"></a>
+<a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip"><img src="docs/bilder/knopf-browser.svg" width="230" alt="Download for Mac / Browser"></a>
 </p>
 
-<p align="center"><sub>On Mac, use the browser version: unzip and open <code>index.html</code>. · <a href="https://github.com/xyzleonn/neunlicht-download/releases">All releases</a></sub></p>
+<p align="center"><sub><b>macOS:</b> No native app yet. <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip">Download Mac / Browser (ZIP)</a>, unzip it, and open <code>index.html</code> in your browser. · <a href="https://github.com/xyzleonn/neunlicht-download/releases">All releases</a></sub></p>
 
 <p align="center"><a href="#how-it-plays">Gameplay</a> · <a href="#controls">Controls</a> · <a href="#who-youll-meet">Characters</a> · <a href="#getting-started">Getting Started</a></p>
 
@@ -181,7 +181,7 @@ The game is available in English and German. It follows your device language, an
 | Windows | Download `Neunlicht.exe` and double-click—no installation needed. If Windows shows a warning, click "More info" and then "Run anyway". The app is not signed yet. |
 | Linux (Debian, Ubuntu) | Download [`Neunlicht-linux.deb`](https://github.com/xyzleonn/neunlicht-download/releases/latest/download/Neunlicht-linux.deb) and install with `sudo apt install ./Neunlicht-linux.deb`. |
 | Linux (other) | Download `Neunlicht-linux.AppImage`, run `chmod +x Neunlicht-linux.AppImage`, and launch it. |
-| Mac and everything else | Download `neunlicht-browser.zip`, unzip, and open `index.html` in your browser. |
+| macOS / Browser | Download [`neunlicht-browser.zip`](https://github.com/xyzleonn/neunlicht-download/releases/latest/download/neunlicht-browser.zip), unzip, and open `index.html` in your browser. No native macOS app yet. |
 
 Your saves stay on your device. Under "Saves" in the menu, you can copy them as text to move them to another device.
 
